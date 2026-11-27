@@ -1,0 +1,7 @@
+# ChemMKG: Multimodal Knowledge Graph for Vietnamese High School Chemistry
+# Core runtime dependencies
+
+neo4j>=5.20.0
+Pillow>=10.0.0
+pypdfium2>=4.30.0
+numpy>=1.26.0

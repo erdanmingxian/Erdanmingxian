@@ -1,0 +1,34 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and Editor files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary outputs & preview artifacts
+scratch/
+output/**/crop_preview/
+output/**/page_visualizations/
+
+# Raw textbook PDFs (Subject to textbook publisher copyright)
+*.pdf
+SGK10.pdf
+
+# Internal reports
+BAO_CAO_DU_LIEU.md
+Bao_cao_tinh_hinh_du_lieu_va_ty_le_chuyen_doi_PDF_sang_KG.docx

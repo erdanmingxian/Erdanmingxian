@@ -1,0 +1,4985 @@
+[
+  {
+    "reaction_id": "RXN_001",
+    "formula_id": "BAI_11_EQ1",
+    "knowledge_point_id": "KP_12",
+    "pedagogical_unit_id": "LESSON_12_SEC_06_U_01_MO_DAU",
+    "lesson": "Bài 11",
+    "page": 53,
+    "clean_equation": "Na + Cl -> Na+ + Cl-",
+    "raw_latex": "\\begin{array}{c} \\mathrm{Na} + \\mathrm{Cl} \\longrightarrow \\mathrm{Na} ^ {+} + \\mathrm{Cl} ^ {-} \\\\ 1 \\mathrm{s} ^ {2} 2 \\mathrm{s} ^ {2} 2 \\mathrm{p} ^ {6} 3 \\mathrm{s} ^ {1} \\quad 1 \\mathrm{s} ^ {2} 2 \\mathrm{s} ^ {2} 2 \\mathrm{p} ^ {6} 3 \\mathrm{s} ^ {2} 3 \\mathrm{p} ^ {5} \\\\ \\text {Na} \\cdot + \\stackrel {{\\bullet}} {{\\bullet}} \\mathrm{Cl}: \\longrightarrow \\mathrm{Na} ^ {+} + \\mathrm{Cl} ^ {-} \\longrightarrow \\mathrm{NaCl} \\end{array}",
+    "reactants": [
+      {
+        "formula": "Na",
+        "clean_text": "Na",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Na",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "Cl",
+        "clean_text": "Cl",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Cl",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Na",
+        "clean_text": "Na+",
+        "coefficient": "1",
+        "charge": "+",
+        "state": null,
+        "display": "Na^{+}",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "Cl",
+        "clean_text": "Cl-",
+        "coefficient": "1",
+        "charge": "-",
+        "state": null,
+        "display": "Cl^{-}",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_002",
+    "formula_id": "BAI_12_EQ2",
+    "knowledge_point_id": "KP_13",
+    "pedagogical_unit_id": "LESSON_13_SEC_09_U_01_HOAT_DONG",
+    "lesson": "Bài 12",
+    "page": 62,
+    "clean_equation": "HCl -> H + Cl",
+    "raw_latex": "\\mathrm{HCl} (\\mathrm{g}) \\longrightarrow \\mathrm{H} (\\mathrm{g}) + \\mathrm{Cl} (\\mathrm{g})",
+    "reactants": [
+      {
+        "formula": "HCl",
+        "clean_text": "HCl",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "HCl",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "H",
+        "clean_text": "H",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "H",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "Cl",
+        "clean_text": "Cl",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "Cl",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_003",
+    "formula_id": "BAI_15_EQ1",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_03_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 72,
+    "clean_equation": "Fe2O3 + CO -> Fe + CO2 (t°)",
+    "raw_latex": "F e _ {2} O _ {3} + C O \\xrightarrow {t ^ {o}} F e + C O _ {2}",
+    "reactants": [
+      {
+        "formula": "Fe2O3",
+        "clean_text": "Fe2O3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Fe2O3",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "CO",
+        "clean_text": "CO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Fe",
+        "clean_text": "Fe",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Fe",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_004",
+    "formula_id": "BAI_15_EQ9",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_06_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 74,
+    "clean_equation": "C + O2 -> CO2 (t°)",
+    "raw_latex": "\\begin{array}{c} 0 \\\\ \\mathrm{C} + \\mathrm{O} _ {2} \\end{array} \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\begin{array}{c} + 4 - 2 \\\\ \\mathrm{CO} _ {2} \\end{array}",
+    "reactants": [
+      {
+        "formula": "C",
+        "clean_text": "C",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "C",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_005",
+    "formula_id": "BAI_15_EQ11",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_06_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 74,
+    "clean_equation": "CH4 + 2 O2 -> CO2 + 2 H2O (t°)",
+    "raw_latex": "\\begin{array}{c} - 4 + 1 \\\\ \\mathrm{CH} _ {4} \\end{array} + 2 \\mathrm{O} _ {2} \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\begin{array}{c} + 4 - 2 \\\\ \\mathrm{CO} _ {2} \\end{array} + 2 \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "CH4",
+        "clean_text": "CH4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CH4",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "2 O2",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_006",
+    "formula_id": "BAI_15_EQ12",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_06_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 74,
+    "clean_equation": "Fe2O3 + 3 CO -> 2 Fe + 3 CO2 (t°)",
+    "raw_latex": "\\mathrm{Fe} _ {2} \\mathrm{O} _ {3} + 3 \\mathrm{CO} \\xrightarrow {\\mathrm{t} ^ {\\circ}} 2 \\mathrm{Fe} + 3 \\mathrm{CO} _ {2}",
+    "reactants": [
+      {
+        "formula": "Fe2O3",
+        "clean_text": "Fe2O3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Fe2O3",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "CO",
+        "clean_text": "3 CO",
+        "coefficient": "3",
+        "charge": null,
+        "state": null,
+        "display": "CO",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Fe",
+        "clean_text": "2 Fe",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "Fe",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "CO2",
+        "clean_text": "3 CO2",
+        "coefficient": "3",
+        "charge": null,
+        "state": null,
+        "display": "CO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_007",
+    "formula_id": "BAI_15_EQ13",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_07_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 75,
+    "clean_equation": "Fe(OH)2 + O2 + H2O -> Fe(OH)3",
+    "raw_latex": "\\mathrm{Fe} (\\mathrm{OH}) _ {2} + \\mathrm{O} _ {2} + \\mathrm{H} _ {2} \\mathrm{O} \\longrightarrow \\mathrm{Fe} (\\mathrm{OH}) _ {3}",
+    "reactants": [
+      {
+        "formula": "Fe(OH)2",
+        "clean_text": "Fe(OH)2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Fe(OH)2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Fe(OH)3",
+        "clean_text": "Fe(OH)3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Fe(OH)3",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_008",
+    "formula_id": "BAI_15_EQ14",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_07_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 75,
+    "clean_equation": "NH3 + O2 -> NO + H2O (t° , xúc tác, P)",
+    "raw_latex": "\\mathrm{NH} _ {3} + \\mathrm{O} _ {2} \\xrightarrow {\\mathrm{t} ^ {\\circ} , \\text {xúc tác, P}} \\mathrm{NO} + \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "NH3",
+        "clean_text": "NH3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "NH3",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NO",
+        "clean_text": "NO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "NO",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t° , xúc tác, P",
+      "catalyst": null,
+      "raw_condition": "t° , xúc tác, P"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_009",
+    "formula_id": "BAI_15_EQ15",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_07_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 75,
+    "clean_equation": "NH3 + O2 -> NO + H2O",
+    "raw_latex": "\\begin{array}{c} ^ {- 3} \\mathrm{NH} _ {3} + ^ {0} \\mathrm{O} _ {2} \\longrightarrow^ {+ 2 - 2} \\mathrm{NO} + ^ {- 2} \\mathrm{H} _ {2} \\mathrm{O} \\\\ \\text {Chất khu} \\quad \\text {Chất oxi hoá} \\end{array}",
+    "reactants": [
+      {
+        "formula": "NH3",
+        "clean_text": "NH3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "NH3",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NO",
+        "clean_text": "NO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "NO",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_010",
+    "formula_id": "BAI_15_EQ18",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_07_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 76,
+    "clean_equation": "4 NH3 + 5 O2 -> 4 NO + 6 H2O",
+    "raw_latex": "4 \\mathrm{NH} _ {3} + 5 \\mathrm{O} _ {2} \\longrightarrow 4 \\mathrm{NO} + 6 \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "NH3",
+        "clean_text": "4 NH3",
+        "coefficient": "4",
+        "charge": null,
+        "state": null,
+        "display": "NH3",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "5 O2",
+        "coefficient": "5",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NO",
+        "clean_text": "4 NO",
+        "coefficient": "4",
+        "charge": null,
+        "state": null,
+        "display": "NO",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "6 H2O",
+        "coefficient": "6",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_011",
+    "formula_id": "BAI_15_EQ19",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_08_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 76,
+    "clean_equation": "N2 + H2 -> NH3 (t° , xúc tác, P)",
+    "raw_latex": "\\begin{array}{l l l} \\text {a) N_{2} + H_{2}} & \\xrightarrow {\\mathrm {t^{\\circ} , xúc tác, P}} & \\mathrm{NH_{3}} \\\\ \\text {b) Al(OH)_{3}} & \\xrightarrow {\\mathrm {t^{\\circ}}} & \\mathrm{Al_{2}O_{3} + H_{2}O} \\\\ \\text {c) C + CO_{2}} & \\xrightarrow {\\mathrm {t^{\\circ}}} & \\mathrm{CO} \\end{array}",
+    "reactants": [
+      {
+        "formula": "N2",
+        "clean_text": "N2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "N2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2",
+        "clean_text": "H2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NH3",
+        "clean_text": "NH3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "NH3",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t° , xúc tác, P",
+      "catalyst": null,
+      "raw_condition": "t° , xúc tác, P"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_012",
+    "formula_id": "BAI_15_EQ19",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_08_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 76,
+    "clean_equation": "Al(OH)3 -> Al2O3 + H2O (t°)",
+    "raw_latex": "\\begin{array}{l l l} \\text {a) N_{2} + H_{2}} & \\xrightarrow {\\mathrm {t^{\\circ} , xúc tác, P}} & \\mathrm{NH_{3}} \\\\ \\text {b) Al(OH)_{3}} & \\xrightarrow {\\mathrm {t^{\\circ}}} & \\mathrm{Al_{2}O_{3} + H_{2}O} \\\\ \\text {c) C + CO_{2}} & \\xrightarrow {\\mathrm {t^{\\circ}}} & \\mathrm{CO} \\end{array}",
+    "reactants": [
+      {
+        "formula": "Al(OH)3",
+        "clean_text": "Al(OH)3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Al(OH)3",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Al2O3",
+        "clean_text": "Al2O3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Al2O3",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_013",
+    "formula_id": "BAI_15_EQ19",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_08_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 76,
+    "clean_equation": "C + CO2 -> CO (t°)",
+    "raw_latex": "\\begin{array}{l l l} \\text {a) N_{2} + H_{2}} & \\xrightarrow {\\mathrm {t^{\\circ} , xúc tác, P}} & \\mathrm{NH_{3}} \\\\ \\text {b) Al(OH)_{3}} & \\xrightarrow {\\mathrm {t^{\\circ}}} & \\mathrm{Al_{2}O_{3} + H_{2}O} \\\\ \\text {c) C + CO_{2}} & \\xrightarrow {\\mathrm {t^{\\circ}}} & \\mathrm{CO} \\end{array}",
+    "reactants": [
+      {
+        "formula": "C",
+        "clean_text": "C",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "C",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO",
+        "clean_text": "CO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_014",
+    "formula_id": "BAI_15_EQ20",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_08_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 76,
+    "clean_equation": "2 C4H10 + 13 O2 -> 8 CO2 + 10 H2O (t°)",
+    "raw_latex": "\\begin{array}{c c c} \\mathrm{C} + \\mathrm{O} _ {2} & \\xrightarrow {\\mathrm{t} ^ {\\circ}} & \\mathrm{CO} _ {2} \\\\ 2 \\mathrm{C} _ {4} \\mathrm{H} _ {1 0} + 1 3 \\mathrm{O} _ {2} & \\xrightarrow {\\mathrm{t} ^ {\\circ}} & 8 \\mathrm{CO} _ {2} + 1 0 \\mathrm{H} _ {2} \\mathrm{O} \\end{array}",
+    "reactants": [
+      {
+        "formula": "C4H10",
+        "clean_text": "2 C4H10",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "C4H10",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "13 O2",
+        "coefficient": "13",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "8 CO2",
+        "coefficient": "8",
+        "charge": null,
+        "state": null,
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "10 H2O",
+        "coefficient": "10",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_015",
+    "formula_id": "BAI_15_EQ21",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_08_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 76,
+    "clean_equation": "4 Fe + 3 O2 + xH2O -> 2 Fe2O3xH2O",
+    "raw_latex": "4 \\mathrm{Fe} + 3 \\mathrm{O} _ {2} + \\mathrm{xH} _ {2} \\mathrm{O} \\longrightarrow 2 \\mathrm{Fe} _ {2} \\mathrm{O} _ {3} \\cdot \\mathrm{xH} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "Fe",
+        "clean_text": "4 Fe",
+        "coefficient": "4",
+        "charge": null,
+        "state": null,
+        "display": "Fe",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "3 O2",
+        "coefficient": "3",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "xH2O",
+        "clean_text": "xH2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "xH2O",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Fe2O3xH2O",
+        "clean_text": "2 Fe2O3xH2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "Fe2O3xH2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_016",
+    "formula_id": "BAI_15_EQ22",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_08_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 77,
+    "clean_equation": "4 FeS2 + 11 O2 -> 2 Fe2O3 + 8 SO2 (t°)",
+    "raw_latex": "\\begin{array}{l} 4 \\mathrm{FeS} _ {2} + 1 1 \\mathrm{O} _ {2} \\xrightarrow {\\mathrm{t} ^ {\\circ}} 2 \\mathrm{Fe} _ {2} \\mathrm{O} _ {3} + 8 \\mathrm{SO} _ {2} \\\\ 2 \\mathrm{SO} _ {2} + \\mathrm{O} _ {2} \\xrightarrow {\\mathrm{xt} , \\mathrm{t} ^ {\\circ}} 2 \\mathrm{SO} _ {3} \\\\ \\mathrm{SO} _ {3} + \\mathrm{H} _ {2} \\mathrm{O} \\longrightarrow \\mathrm{H} _ {2} \\mathrm{SO} _ {4} \\end{array}",
+    "reactants": [
+      {
+        "formula": "FeS2",
+        "clean_text": "4 FeS2",
+        "coefficient": "4",
+        "charge": null,
+        "state": null,
+        "display": "FeS2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "11 O2",
+        "coefficient": "11",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Fe2O3",
+        "clean_text": "2 Fe2O3",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "Fe2O3",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "SO2",
+        "clean_text": "8 SO2",
+        "coefficient": "8",
+        "charge": null,
+        "state": null,
+        "display": "SO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_017",
+    "formula_id": "BAI_15_EQ22",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_08_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 77,
+    "clean_equation": "2 SO2 + O2 -> 2 SO3 (xt , t°)",
+    "raw_latex": "\\begin{array}{l} 4 \\mathrm{FeS} _ {2} + 1 1 \\mathrm{O} _ {2} \\xrightarrow {\\mathrm{t} ^ {\\circ}} 2 \\mathrm{Fe} _ {2} \\mathrm{O} _ {3} + 8 \\mathrm{SO} _ {2} \\\\ 2 \\mathrm{SO} _ {2} + \\mathrm{O} _ {2} \\xrightarrow {\\mathrm{xt} , \\mathrm{t} ^ {\\circ}} 2 \\mathrm{SO} _ {3} \\\\ \\mathrm{SO} _ {3} + \\mathrm{H} _ {2} \\mathrm{O} \\longrightarrow \\mathrm{H} _ {2} \\mathrm{SO} _ {4} \\end{array}",
+    "reactants": [
+      {
+        "formula": "SO2",
+        "clean_text": "2 SO2",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "SO2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "SO3",
+        "clean_text": "2 SO3",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "SO3",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "xt , t°",
+      "catalyst": "xt , t°",
+      "raw_condition": "xt , t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_018",
+    "formula_id": "BAI_15_EQ22",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_08_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 77,
+    "clean_equation": "SO3 + H2O -> H2SO4",
+    "raw_latex": "\\begin{array}{l} 4 \\mathrm{FeS} _ {2} + 1 1 \\mathrm{O} _ {2} \\xrightarrow {\\mathrm{t} ^ {\\circ}} 2 \\mathrm{Fe} _ {2} \\mathrm{O} _ {3} + 8 \\mathrm{SO} _ {2} \\\\ 2 \\mathrm{SO} _ {2} + \\mathrm{O} _ {2} \\xrightarrow {\\mathrm{xt} , \\mathrm{t} ^ {\\circ}} 2 \\mathrm{SO} _ {3} \\\\ \\mathrm{SO} _ {3} + \\mathrm{H} _ {2} \\mathrm{O} \\longrightarrow \\mathrm{H} _ {2} \\mathrm{SO} _ {4} \\end{array}",
+    "reactants": [
+      {
+        "formula": "SO3",
+        "clean_text": "SO3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "SO3",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "H2SO4",
+        "clean_text": "H2SO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2SO4",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_019",
+    "formula_id": "BAI_15_EQ25",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_08_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 77,
+    "clean_equation": "N2 + O2 -> 2 NO (tia lửa điện)",
+    "raw_latex": "\\mathrm{N} _ {2} + \\mathrm{O} _ {2} \\xrightarrow {\\text {tia lửa điện}} 2 \\mathrm{NO}",
+    "reactants": [
+      {
+        "formula": "N2",
+        "clean_text": "N2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "N2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NO",
+        "clean_text": "2 NO",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NO",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": "tia lửa điện",
+      "raw_condition": "tia lửa điện"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_020",
+    "formula_id": "BAI_15_EQ26",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_08_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 77,
+    "clean_equation": "2 NO + O2 -> 2 NO2",
+    "raw_latex": "2 \\mathrm{NO} + \\mathrm{O} _ {2} \\longrightarrow 2 \\mathrm{NO} _ {2}",
+    "reactants": [
+      {
+        "formula": "NO",
+        "clean_text": "2 NO",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NO",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NO2",
+        "clean_text": "2 NO2",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_021",
+    "formula_id": "BAI_15_EQ27",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_08_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 77,
+    "clean_equation": "4 NO2 + O2 + 2 H2O -> 4 HNO3",
+    "raw_latex": "4 \\mathrm{NO} _ {2} + \\mathrm{O} _ {2} + 2 \\mathrm{H} _ {2} \\mathrm{O} \\longrightarrow 4 \\mathrm{HNO} _ {3}",
+    "reactants": [
+      {
+        "formula": "NO2",
+        "clean_text": "4 NO2",
+        "coefficient": "4",
+        "charge": null,
+        "state": null,
+        "display": "NO2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "HNO3",
+        "clean_text": "4 HNO3",
+        "coefficient": "4",
+        "charge": null,
+        "state": null,
+        "display": "HNO3",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_022",
+    "formula_id": "BAI_15_EQ28",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_09_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 77,
+    "clean_equation": "C2H2 + O2 -> CO2 + H2O (t°)",
+    "raw_latex": "\\mathrm{C} _ {2} \\mathrm{H} _ {2} + \\mathrm{O} _ {2} \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{CO} _ {2} + \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "C2H2",
+        "clean_text": "C2H2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "C2H2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_023",
+    "formula_id": "BAI_15_EQ30",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_09_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 78,
+    "clean_equation": "CO2 + C -> CO (t°)",
+    "raw_latex": "\\mathrm{CO} _ {2} + \\mathrm{C} \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{CO}",
+    "reactants": [
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "C",
+        "clean_text": "C",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "C",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO",
+        "clean_text": "CO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_024",
+    "formula_id": "BAI_15_EQ32",
+    "knowledge_point_id": "KP_16",
+    "pedagogical_unit_id": "LESSON_16_SEC_09_U_01_MO_DAU",
+    "lesson": "Bài 15",
+    "page": 78,
+    "clean_equation": "10 FeSO4 + 2 KMnO4 + 8 H2SO4 -> 5 Fe2(SO4)3 + K2SO4 + 2 MnSO4 + 8 H2O",
+    "raw_latex": "1 0 \\mathrm{FeSO} _ {4} + 2 \\mathrm{KMnO} _ {4} + 8 \\mathrm{H} _ {2} \\mathrm{SO} _ {4} \\longrightarrow 5 \\mathrm{Fe} _ {2} (\\mathrm{SO} _ {4}) _ {3} + \\mathrm{K} _ {2} \\mathrm{SO} _ {4} + 2 \\mathrm{MnSO} _ {4} + 8 \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "FeSO4",
+        "clean_text": "10 FeSO4",
+        "coefficient": "10",
+        "charge": null,
+        "state": null,
+        "display": "FeSO4",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "KMnO4",
+        "clean_text": "2 KMnO4",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "KMnO4",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2SO4",
+        "clean_text": "8 H2SO4",
+        "coefficient": "8",
+        "charge": null,
+        "state": null,
+        "display": "H2SO4",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Fe2(SO4)3",
+        "clean_text": "5 Fe2(SO4)3",
+        "coefficient": "5",
+        "charge": null,
+        "state": null,
+        "display": "Fe2(SO4)3",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "K2SO4",
+        "clean_text": "K2SO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "K2SO4",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "MnSO4",
+        "clean_text": "2 MnSO4",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "MnSO4",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "8 H2O",
+        "coefficient": "8",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_025",
+    "formula_id": "BAI_16_EQ1",
+    "knowledge_point_id": "KP_17",
+    "pedagogical_unit_id": "LESSON_17_SEC_02_U_01_EM_CO_BIET",
+    "lesson": "Bài 16",
+    "page": 80,
+    "clean_equation": "Fe2O3 + CO -> FeO + CO2 (t°)",
+    "raw_latex": "\\mathrm{Fe} _ {2} \\mathrm{O} _ {3} + \\mathrm{CO} \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{FeO} + \\mathrm{CO} _ {2} \\quad \\mathrm{FeO} + \\mathrm{CO} \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{Fe} + \\mathrm{CO} _ {2}",
+    "reactants": [
+      {
+        "formula": "Fe2O3",
+        "clean_text": "Fe2O3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Fe2O3",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "CO",
+        "clean_text": "CO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "FeO",
+        "clean_text": "FeO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "FeO",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_026",
+    "formula_id": "BAI_16_EQ1",
+    "knowledge_point_id": "KP_17",
+    "pedagogical_unit_id": "LESSON_17_SEC_02_U_01_EM_CO_BIET",
+    "lesson": "Bài 16",
+    "page": 80,
+    "clean_equation": "FeO + CO -> Fe + CO2 (t°)",
+    "raw_latex": "\\mathrm{Fe} _ {2} \\mathrm{O} _ {3} + \\mathrm{CO} \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{FeO} + \\mathrm{CO} _ {2} \\quad \\mathrm{FeO} + \\mathrm{CO} \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{Fe} + \\mathrm{CO} _ {2}",
+    "reactants": [
+      {
+        "formula": "FeO",
+        "clean_text": "FeO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "FeO",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "CO",
+        "clean_text": "CO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Fe",
+        "clean_text": "Fe",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Fe",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_027",
+    "formula_id": "BAI_16_EQ2",
+    "knowledge_point_id": "KP_17",
+    "pedagogical_unit_id": "LESSON_17_SEC_02_U_01_EM_CO_BIET",
+    "lesson": "Bài 16",
+    "page": 80,
+    "clean_equation": "ZnS + O2 -> ZnO + SO2 (t°)",
+    "raw_latex": "\\mathrm{ZnS} + \\mathrm{O} _ {2} \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{ZnO} + \\mathrm{SO} _ {2} \\quad \\mathrm{ZnO} + \\mathrm{C} \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{Zn} + \\mathrm{CO}",
+    "reactants": [
+      {
+        "formula": "ZnS",
+        "clean_text": "ZnS",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "ZnS",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "ZnO",
+        "clean_text": "ZnO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "ZnO",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "SO2",
+        "clean_text": "SO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "SO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_028",
+    "formula_id": "BAI_16_EQ2",
+    "knowledge_point_id": "KP_17",
+    "pedagogical_unit_id": "LESSON_17_SEC_02_U_01_EM_CO_BIET",
+    "lesson": "Bài 16",
+    "page": 80,
+    "clean_equation": "ZnO + C -> Zn + CO (t°)",
+    "raw_latex": "\\mathrm{ZnS} + \\mathrm{O} _ {2} \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{ZnO} + \\mathrm{SO} _ {2} \\quad \\mathrm{ZnO} + \\mathrm{C} \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{Zn} + \\mathrm{CO}",
+    "reactants": [
+      {
+        "formula": "ZnO",
+        "clean_text": "ZnO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "ZnO",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "C",
+        "clean_text": "C",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "C",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Zn",
+        "clean_text": "Zn",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Zn",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "CO",
+        "clean_text": "CO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_029",
+    "formula_id": "BAI_16_EQ3",
+    "knowledge_point_id": "KP_17",
+    "pedagogical_unit_id": "LESSON_17_SEC_02_U_01_EM_CO_BIET",
+    "lesson": "Bài 16",
+    "page": 80,
+    "clean_equation": "NaCl + H2O -> NaOH + Cl2 + H2 (điện phân dung dịch có màng ngăn xốp)",
+    "raw_latex": "\\mathrm{NaCl} + \\mathrm{H} _ {2} \\mathrm{O} \\xrightarrow [ \\text {có   màng   ngăn   xốp} ]{\\text {điện   phân   dung   dịch}} \\mathrm{NaOH} + \\mathrm{Cl} _ {2} + \\mathrm{H} _ {2}",
+    "reactants": [
+      {
+        "formula": "NaCl",
+        "clean_text": "NaCl",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "NaCl",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NaOH",
+        "clean_text": "NaOH",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "NaOH",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "Cl2",
+        "clean_text": "Cl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Cl2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2",
+        "clean_text": "H2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": "điện phân dung dịch có màng ngăn xốp"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_030",
+    "formula_id": "BAI_16_EQ4",
+    "knowledge_point_id": "KP_17",
+    "pedagogical_unit_id": "LESSON_17_SEC_02_U_01_EM_CO_BIET",
+    "lesson": "Bài 16",
+    "page": 80,
+    "clean_equation": "C2H5OH + O2 -> CO2 + H2O (t°)",
+    "raw_latex": "\\mathrm{C}_2\\mathrm{H}_5\\mathrm{OH} + \\mathrm{O}_2 \\xrightarrow{\\mathrm{t}^\\circ} \\mathrm{CO}_2 + \\mathrm{H}_2\\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "C2H5OH",
+        "clean_text": "C2H5OH",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "C2H5OH",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_031",
+    "formula_id": "BAI_16_EQ6",
+    "knowledge_point_id": "KP_17",
+    "pedagogical_unit_id": "LESSON_17_SEC_02_U_01_EM_CO_BIET",
+    "lesson": "Bài 16",
+    "page": 80,
+    "clean_equation": "Cu + O2 + H2SO4 -> CuSO4 + H2O",
+    "raw_latex": "\\mathrm{Cu} + \\mathrm{O} _ {2} + \\mathrm{H} _ {2} \\mathrm{SO} _ {4} \\longrightarrow \\mathrm{CuSO} _ {4} + \\mathrm{H} _ {2} \\mathrm{O}\\tag{1}",
+    "reactants": [
+      {
+        "formula": "Cu",
+        "clean_text": "Cu",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Cu",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2SO4",
+        "clean_text": "H2SO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2SO4",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CuSO4",
+        "clean_text": "CuSO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CuSO4",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_032",
+    "formula_id": "BAI_16_EQ7",
+    "knowledge_point_id": "KP_17",
+    "pedagogical_unit_id": "LESSON_17_SEC_02_U_01_EM_CO_BIET",
+    "lesson": "Bài 16",
+    "page": 80,
+    "clean_equation": "Cu + H2SO4 -> CuSO4 + SO2 + H2O (t°)",
+    "raw_latex": "\\mathrm{Cu} + \\mathrm{H} _ {2} \\mathrm{SO} _ {4} (\\text {đặc}) \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{CuSO} _ {4} + \\mathrm{SO} _ {2} + \\mathrm{H} _ {2} \\mathrm{O}\\tag{2}",
+    "reactants": [
+      {
+        "formula": "Cu",
+        "clean_text": "Cu",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Cu",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2SO4",
+        "clean_text": "H2SO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2SO4",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CuSO4",
+        "clean_text": "CuSO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CuSO4",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "SO2",
+        "clean_text": "SO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "SO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_033",
+    "formula_id": "BAI_17_EQ1",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_04_U_01_MO_DAU",
+    "lesson": "Bài 17",
+    "page": 82,
+    "clean_equation": "2 KMnO4 -> K2MnO4 + MnO2 + O2",
+    "raw_latex": "2 \\mathrm{KMnO} _ {4} \\longrightarrow \\mathrm{K} _ {2} \\mathrm{MnO} _ {4} + \\mathrm{MnO} _ {2} + \\mathrm{O} _ {2}",
+    "reactants": [
+      {
+        "formula": "KMnO4",
+        "clean_text": "2 KMnO4",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "KMnO4",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "K2MnO4",
+        "clean_text": "K2MnO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "K2MnO4",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "MnO2",
+        "clean_text": "MnO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "MnO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_034",
+    "formula_id": "BAI_17_EQ3",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_05_U_03_EM_CO_BIET",
+    "lesson": "Bài 17",
+    "page": 83,
+    "clean_equation": "2 H2 + O2 -> 2 H2O [ΔrH° = -571.6 kJ]",
+    "raw_latex": "2 \\mathrm{H} _ {2} (\\mathrm{g}) + \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow 2 \\mathrm{H} _ {2} \\mathrm{O} (\\mathrm{l}) \\quad \\Delta_ {\\mathrm{r}} \\mathrm{H} _ {2 9 8} ^ {\\circ} = - 5 7 1, 6 \\mathrm{kJ}",
+    "reactants": [
+      {
+        "formula": "H2",
+        "clean_text": "2 H2",
+        "coefficient": "2",
+        "charge": null,
+        "state": "g",
+        "display": "H2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": "l",
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": -571.6,
+      "heat_nature": "EXOTHERMIC",
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_035",
+    "formula_id": "BAI_17_EQ5",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_05_U_03_EM_CO_BIET",
+    "lesson": "Bài 17",
+    "page": 84,
+    "clean_equation": "Cu(OH)2 -> CuO + H2O (t°) [ΔrH° = 9.0 kJ]",
+    "raw_latex": "\\mathrm{Cu(OH)} _ {2} (\\mathrm{s}) \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{CuO(s)} + \\mathrm{H} _ {2} \\mathrm{O} (l) \\quad \\Delta_ {\\mathrm{r}} \\mathrm{H} _ {2 9 8} ^ {\\circ} = + 9, 0 \\mathrm{kJ}",
+    "reactants": [
+      {
+        "formula": "Cu(OH)2",
+        "clean_text": "Cu(OH)2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "s",
+        "display": "Cu(OH)2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CuO",
+        "clean_text": "CuO",
+        "coefficient": "1",
+        "charge": null,
+        "state": "s",
+        "display": "CuO",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": "l",
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": 9.0,
+      "heat_nature": "ENDOTHERMIC",
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_036",
+    "formula_id": "BAI_17_EQ6",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_05_U_03_EM_CO_BIET",
+    "lesson": "Bài 17",
+    "page": 84,
+    "clean_equation": "C (graphite) + O2 -> CO2 (t°)",
+    "raw_latex": "\\mathrm{C} (\\text {graphite}) + \\mathrm{O} _ {2} (\\mathrm{g}) \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{CO} _ {2} (\\mathrm{g})",
+    "reactants": [
+      {
+        "formula": "C",
+        "clean_text": "C (graphite)",
+        "coefficient": "1",
+        "charge": null,
+        "state": "graphite",
+        "display": "C",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_037",
+    "formula_id": "BAI_17_EQ10",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_05_U_03_EM_CO_BIET",
+    "lesson": "Bài 17",
+    "page": 84,
+    "clean_equation": "CH3OH + 3/2 O2 -> CO2 + 2 H2O (t°)",
+    "raw_latex": "\\mathrm{CH} _ {3} \\mathrm{OH} (\\mathrm{l}) + \\frac {3}{2} \\mathrm{O} _ {2} (\\mathrm{g}) \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{CO} _ {2} (\\mathrm{g}) + 2 \\mathrm{H} _ {2} \\mathrm{O} (\\mathrm{l})",
+    "reactants": [
+      {
+        "formula": "CH3OH",
+        "clean_text": "CH3OH",
+        "coefficient": "1",
+        "charge": null,
+        "state": "l",
+        "display": "CH3OH",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "3/2 O2",
+        "coefficient": "3/2",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": "l",
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_038",
+    "formula_id": "BAI_17_EQ12",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_06_U_01_MO_DAU",
+    "lesson": "Bài 17",
+    "page": 84,
+    "clean_equation": "CaCO3 -> CaO + CO2",
+    "raw_latex": "(1) \\mathrm{CaCO} _ {3} (\\mathrm{s}) \\longrightarrow \\mathrm{CaO} (\\mathrm{s}) + \\mathrm{CO} _ {2} (\\mathrm{g})",
+    "reactants": [
+      {
+        "formula": "CaCO3",
+        "clean_text": "CaCO3",
+        "coefficient": "1",
+        "charge": null,
+        "state": "s",
+        "display": "CaCO3",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CaO",
+        "clean_text": "CaO",
+        "coefficient": "1",
+        "charge": null,
+        "state": "s",
+        "display": "CaO",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_039",
+    "formula_id": "BAI_17_EQ14",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_06_U_01_MO_DAU",
+    "lesson": "Bài 17",
+    "page": 84,
+    "clean_equation": "C2H4 + H2 -> C2H6",
+    "raw_latex": "(2) \\mathrm{C} _ {2} \\mathrm{H} _ {4} (\\mathrm{g}) + \\mathrm{H} _ {2} (\\mathrm{g}) \\longrightarrow \\mathrm{C} _ {2} \\mathrm{H} _ {6} (\\mathrm{g})",
+    "reactants": [
+      {
+        "formula": "C2H4",
+        "clean_text": "C2H4",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "C2H4",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2",
+        "clean_text": "H2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "H2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "C2H6",
+        "clean_text": "C2H6",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "C2H6",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_040",
+    "formula_id": "BAI_17_EQ16",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_06_U_01_MO_DAU",
+    "lesson": "Bài 17",
+    "page": 84,
+    "clean_equation": "Fe2O3 + 2 Al -> Al2O3 + 2 Fe",
+    "raw_latex": "(3) \\mathrm{Fe} _ {2} \\mathrm{O} _ {3} (\\mathrm{s}) + 2 \\mathrm{Al} (\\mathrm{s}) \\longrightarrow \\mathrm{Al} _ {2} \\mathrm{O} _ {3} (\\mathrm{s}) + 2 \\mathrm{Fe} (\\mathrm{s})",
+    "reactants": [
+      {
+        "formula": "Fe2O3",
+        "clean_text": "Fe2O3",
+        "coefficient": "1",
+        "charge": null,
+        "state": "s",
+        "display": "Fe2O3",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "Al",
+        "clean_text": "2 Al",
+        "coefficient": "2",
+        "charge": null,
+        "state": "s",
+        "display": "Al",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Al2O3",
+        "clean_text": "Al2O3",
+        "coefficient": "1",
+        "charge": null,
+        "state": "s",
+        "display": "Al2O3",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "Fe",
+        "clean_text": "2 Fe",
+        "coefficient": "2",
+        "charge": null,
+        "state": "s",
+        "display": "Fe",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_041",
+    "formula_id": "BAI_17_EQ18",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_06_U_01_MO_DAU",
+    "lesson": "Bài 17",
+    "page": 84,
+    "clean_equation": "CO + 1/2 O2 -> CO2",
+    "raw_latex": "\\mathrm{CO(g)} + \\frac {1}{2} \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow \\mathrm{CO} _ {2} (\\mathrm{g})",
+    "reactants": [
+      {
+        "formula": "CO",
+        "clean_text": "CO",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "CO",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "1/2 O2",
+        "coefficient": "1/2",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_042",
+    "formula_id": "BAI_17_EQ21",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_08_U_01_EM_DA_HOC",
+    "lesson": "Bài 17",
+    "page": 85,
+    "clean_equation": "H2 + 1/2 O2 -> H2O",
+    "raw_latex": "\\mathrm{H} _ {2} (\\mathrm{g}) + \\frac {1}{2} \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow \\mathrm{H} _ {2} \\mathrm{O} (l)",
+    "reactants": [
+      {
+        "formula": "H2",
+        "clean_text": "H2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "H2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "1/2 O2",
+        "coefficient": "1/2",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": "l",
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_043",
+    "formula_id": "BAI_17_EQ25",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_09_U_02_LY_THUYET",
+    "lesson": "Bài 17",
+    "page": 86,
+    "clean_equation": "SO2 + 1/2 O2 -> SO3",
+    "raw_latex": "\\mathrm{SO} _ {2} (\\mathrm{g}) + \\frac {1}{2} \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow \\mathrm{SO} _ {3} (\\mathrm{l})",
+    "reactants": [
+      {
+        "formula": "SO2",
+        "clean_text": "SO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "SO2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "1/2 O2",
+        "coefficient": "1/2",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "SO3",
+        "clean_text": "SO3",
+        "coefficient": "1",
+        "charge": null,
+        "state": "l",
+        "display": "SO3",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_044",
+    "formula_id": "BAI_17_EQ27",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_09_U_02_LY_THUYET",
+    "lesson": "Bài 17",
+    "page": 87,
+    "clean_equation": "4 FeS2 + 11 O2 -> 2 Fe2O3 + 8 SO2",
+    "raw_latex": "4 \\mathrm{FeS} _ {2} (\\mathrm{s}) + 1 1 \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow 2 \\mathrm{Fe} _ {2} \\mathrm{O} _ {3} (\\mathrm{s}) + 8 \\mathrm{SO} _ {2} (\\mathrm{g})",
+    "reactants": [
+      {
+        "formula": "FeS2",
+        "clean_text": "4 FeS2",
+        "coefficient": "4",
+        "charge": null,
+        "state": "s",
+        "display": "FeS2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "11 O2",
+        "coefficient": "11",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Fe2O3",
+        "clean_text": "2 Fe2O3",
+        "coefficient": "2",
+        "charge": null,
+        "state": "s",
+        "display": "Fe2O3",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "SO2",
+        "clean_text": "8 SO2",
+        "coefficient": "8",
+        "charge": null,
+        "state": "g",
+        "display": "SO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_045",
+    "formula_id": "BAI_17_EQ31",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_10_U_01_MO_DAU",
+    "lesson": "Bài 17",
+    "page": 87,
+    "clean_equation": "C (kim cương) -> C (graphite) [ΔrH° = -1.9 kJ]",
+    "raw_latex": "\\mathrm{C} (\\text {kim cương}) \\longrightarrow \\mathrm{C} (\\text {graphite}) \\quad \\Delta_ {\\mathrm{r}} \\mathrm{H} _ {2 9 8} ^ {\\circ} = - 1, 9 \\mathrm{kJ}",
+    "reactants": [
+      {
+        "formula": "C",
+        "clean_text": "C (kim cương)",
+        "coefficient": "1",
+        "charge": null,
+        "state": "kim cương",
+        "display": "C",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "C",
+        "clean_text": "C (graphite)",
+        "coefficient": "1",
+        "charge": null,
+        "state": "graphite",
+        "display": "C",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": -1.9,
+      "heat_nature": "EXOTHERMIC",
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_046",
+    "formula_id": "BAI_17_EQ32",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_10_U_01_MO_DAU",
+    "lesson": "Bài 17",
+    "page": 87,
+    "clean_equation": "C2H6 + 7/2 O2 -> 2 CO2 + 3 H2O (t°)",
+    "raw_latex": "\\mathrm{C}_2\\mathrm{H}_6(\\mathrm{g}) + \\frac{7}{2}\\mathrm{O}_2(\\mathrm{g}) \\xrightarrow{\\mathrm{t}^\\circ} 2\\mathrm{CO}_2(\\mathrm{g}) + 3\\mathrm{H}_2\\mathrm{O}(\\mathrm{l})",
+    "reactants": [
+      {
+        "formula": "C2H6",
+        "clean_text": "C2H6",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "C2H6",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "7/2 O2",
+        "coefficient": "7/2",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "2 CO2",
+        "coefficient": "2",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "3 H2O",
+        "coefficient": "3",
+        "charge": null,
+        "state": "l",
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_047",
+    "formula_id": "BAI_17_EQ34",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_10_U_01_MO_DAU",
+    "lesson": "Bài 17",
+    "page": 88,
+    "clean_equation": "H2 + Cl2 -> 2 HCl",
+    "raw_latex": "\\mathrm{H} _ {2} (\\mathrm{g}) + \\mathrm{Cl} _ {2} (\\mathrm{g}) \\longrightarrow 2 \\mathrm{HCl} (\\mathrm{g})",
+    "reactants": [
+      {
+        "formula": "H2",
+        "clean_text": "H2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "H2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "Cl2",
+        "clean_text": "Cl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "Cl2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "HCl",
+        "clean_text": "2 HCl",
+        "coefficient": "2",
+        "charge": null,
+        "state": "g",
+        "display": "HCl",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_048",
+    "formula_id": "BAI_17_EQ40",
+    "knowledge_point_id": "KP_18",
+    "pedagogical_unit_id": "LESSON_18_SEC_11_U_03_EM_CO_BIET",
+    "lesson": "Bài 17",
+    "page": 89,
+    "clean_equation": "N2 + O2 -> 2 NO",
+    "raw_latex": "\\mathrm{N} _ {2} (\\mathrm{g}) + \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow 2 \\mathrm{NO} (\\mathrm{g})",
+    "reactants": [
+      {
+        "formula": "N2",
+        "clean_text": "N2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "N2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NO",
+        "clean_text": "2 NO",
+        "coefficient": "2",
+        "charge": null,
+        "state": "g",
+        "display": "NO",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_049",
+    "formula_id": "BAI_18_EQ2",
+    "knowledge_point_id": "KP_19",
+    "pedagogical_unit_id": "LESSON_19_SEC_02_U_01_EM_CO_BIET",
+    "lesson": "Bài 18",
+    "page": 90,
+    "clean_equation": "CO + 1/2 O2 -> CO2 [ΔrH° = -283.0 kJ]",
+    "raw_latex": "\\mathrm{CO(g)} + \\frac{1}{2} \\mathrm{O}_{2}(\\mathrm{~g}) \\longrightarrow \\mathrm{CO}_{2}(\\mathrm{~g}) \\quad \\Delta_{\\mathrm{r}} \\mathrm{H}_{298}^{\\mathrm{o}} = -283,0 \\mathrm{~kJ}",
+    "reactants": [
+      {
+        "formula": "CO",
+        "clean_text": "CO",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "CO",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "1/2 O2",
+        "coefficient": "1/2",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": -283.0,
+      "heat_nature": "EXOTHERMIC",
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_050",
+    "formula_id": "BAI_18_EQ3",
+    "knowledge_point_id": "KP_19",
+    "pedagogical_unit_id": "LESSON_19_SEC_03_U_02_LY_THUYET",
+    "lesson": "Bài 18",
+    "page": 91,
+    "clean_equation": "CH4 + 2 O2 -> CO2 + 2 H2O [ΔrH° = -890.3 kJ]",
+    "raw_latex": "\\mathrm{CH} _ {4} (\\mathrm{g}) + 2 \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow \\mathrm{CO} _ {2} (\\mathrm{g}) + 2 \\mathrm{H} _ {2} \\mathrm{O} (\\mathrm{l}) \\quad \\Delta_ {\\mathrm{r}} \\mathrm{H} _ {2 9 8} ^ {\\circ} = - 8 9 0, 3 \\mathrm{kJ}",
+    "reactants": [
+      {
+        "formula": "CH4",
+        "clean_text": "CH4",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "CH4",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "2 O2",
+        "coefficient": "2",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": "l",
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": -890.3,
+      "heat_nature": "EXOTHERMIC",
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_051",
+    "formula_id": "BAI_18_EQ4",
+    "knowledge_point_id": "KP_19",
+    "pedagogical_unit_id": "LESSON_19_SEC_03_U_02_LY_THUYET",
+    "lesson": "Bài 18",
+    "page": 91,
+    "clean_equation": "C2H5OH + 3 O2 -> 2 CO2 + 3 H2O [ΔrH° = -1365.0 kJ]",
+    "raw_latex": "\\mathrm{C} _ {2} \\mathrm{H} _ {5} \\mathrm{OH} (\\mathrm{l}) + 3 \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow 2 \\mathrm{CO} _ {2} (\\mathrm{g}) + 3 \\mathrm{H} _ {2} \\mathrm{O} (\\mathrm{l}) \\quad \\Delta_ {\\mathrm{r}} \\mathrm{H} _ {2 9 8} ^ {\\circ} = - 1 3 6 5 \\mathrm{kJ}",
+    "reactants": [
+      {
+        "formula": "C2H5OH",
+        "clean_text": "C2H5OH",
+        "coefficient": "1",
+        "charge": null,
+        "state": "l",
+        "display": "C2H5OH",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "3 O2",
+        "coefficient": "3",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "2 CO2",
+        "coefficient": "2",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "3 H2O",
+        "coefficient": "3",
+        "charge": null,
+        "state": "l",
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": -1365.0,
+      "heat_nature": "EXOTHERMIC",
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_052",
+    "formula_id": "BAI_18_EQ5",
+    "knowledge_point_id": "KP_19",
+    "pedagogical_unit_id": "LESSON_19_SEC_03_U_02_LY_THUYET",
+    "lesson": "Bài 18",
+    "page": 91,
+    "clean_equation": "C57H110O6 + 163/2 O2 -> 57 CO2 + 55 H2O [ΔrH° = -35807.0 kJ]",
+    "raw_latex": "\\mathrm{C} _ {5 7} \\mathrm{H} _ {1 1 0} \\mathrm{O} _ {6} (\\mathrm{s}) + \\frac {1 6 3}{2} \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow 5 7 \\mathrm{CO} _ {2} (\\mathrm{g}) + 5 5 \\mathrm{H} _ {2} \\mathrm{O} (\\mathrm{l}) \\quad \\Delta_ {\\mathrm{r}} \\mathrm{H} _ {2 9 8} ^ {\\circ} = - 3 5 8 0 7 \\mathrm{kJ}",
+    "reactants": [
+      {
+        "formula": "C57H110O6",
+        "clean_text": "C57H110O6",
+        "coefficient": "1",
+        "charge": null,
+        "state": "s",
+        "display": "C57H110O6",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "163/2 O2",
+        "coefficient": "163/2",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "57 CO2",
+        "coefficient": "57",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "55 H2O",
+        "coefficient": "55",
+        "charge": null,
+        "state": "l",
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": -35807.0,
+      "heat_nature": "EXOTHERMIC",
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_053",
+    "formula_id": "BAI_18_EQ6",
+    "knowledge_point_id": "KP_19",
+    "pedagogical_unit_id": "LESSON_19_SEC_03_U_02_LY_THUYET",
+    "lesson": "Bài 18",
+    "page": 91,
+    "clean_equation": "CH3COCH3 + 4 O2 -> 3 CO2 + 3 H2O",
+    "raw_latex": "\\mathrm{CH} _ {3} \\mathrm{COCH} _ {3} (\\mathrm{g}) + 4 \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow 3 \\mathrm{CO} _ {2} (\\mathrm{g}) + 3 \\mathrm{H} _ {2} \\mathrm{O} (\\mathrm{g})",
+    "reactants": [
+      {
+        "formula": "CH3COCH3",
+        "clean_text": "CH3COCH3",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "CH3COCH3",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "4 O2",
+        "coefficient": "4",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "3 CO2",
+        "coefficient": "3",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "3 H2O",
+        "coefficient": "3",
+        "charge": null,
+        "state": "g",
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_054",
+    "formula_id": "BAI_18_EQ7",
+    "knowledge_point_id": "KP_19",
+    "pedagogical_unit_id": "LESSON_19_SEC_03_U_02_LY_THUYET",
+    "lesson": "Bài 18",
+    "page": 91,
+    "clean_equation": "C3H8 + 5 O2 -> 3 CO2 + 4 H2O [ΔrH° = -2220.0 kJ]",
+    "raw_latex": "\\begin{array}{l} \\mathrm{C} _ {3} \\mathrm{H} _ {8} (\\mathrm{g}) + 5 \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow 3 \\mathrm{CO} _ {2} (\\mathrm{g}) + 4 \\mathrm{H} _ {2} \\mathrm{O} (\\mathrm{l}) \\\\ \\mathrm{C} _ {4} \\mathrm{H} _ {1 0} (\\mathrm{g}) + \\frac {1 3}{2} \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow 4 \\mathrm{CO} _ {2} (\\mathrm{g}) + 5 \\mathrm{H} _ {2} \\mathrm{O} (\\mathrm{l}) \\end{array} \\quad \\begin{array}{l} \\Delta_ {\\mathrm{r}} \\mathrm{H} _ {2 9 8} ^ {\\circ} = - 2 2 2 0 \\mathrm{kJ} \\\\ \\Delta_ {\\mathrm{r}} \\mathrm{H} _ {2 9 8} ^ {\\circ} = - 2 8 7 4 \\mathrm{kJ} \\end{array}",
+    "reactants": [
+      {
+        "formula": "C3H8",
+        "clean_text": "C3H8",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "C3H8",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "5 O2",
+        "coefficient": "5",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "3 CO2",
+        "coefficient": "3",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "4 H2O",
+        "coefficient": "4",
+        "charge": null,
+        "state": "l",
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": -2220.0,
+      "heat_nature": "EXOTHERMIC",
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_055",
+    "formula_id": "BAI_18_EQ7",
+    "knowledge_point_id": "KP_19",
+    "pedagogical_unit_id": "LESSON_19_SEC_03_U_02_LY_THUYET",
+    "lesson": "Bài 18",
+    "page": 91,
+    "clean_equation": "C4H10 + 13/2 O2 -> 4 CO2 + 5 H2O [ΔrH° = -2874.0 kJ]",
+    "raw_latex": "\\begin{array}{l} \\mathrm{C} _ {3} \\mathrm{H} _ {8} (\\mathrm{g}) + 5 \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow 3 \\mathrm{CO} _ {2} (\\mathrm{g}) + 4 \\mathrm{H} _ {2} \\mathrm{O} (\\mathrm{l}) \\\\ \\mathrm{C} _ {4} \\mathrm{H} _ {1 0} (\\mathrm{g}) + \\frac {1 3}{2} \\mathrm{O} _ {2} (\\mathrm{g}) \\longrightarrow 4 \\mathrm{CO} _ {2} (\\mathrm{g}) + 5 \\mathrm{H} _ {2} \\mathrm{O} (\\mathrm{l}) \\end{array} \\quad \\begin{array}{l} \\Delta_ {\\mathrm{r}} \\mathrm{H} _ {2 9 8} ^ {\\circ} = - 2 2 2 0 \\mathrm{kJ} \\\\ \\Delta_ {\\mathrm{r}} \\mathrm{H} _ {2 9 8} ^ {\\circ} = - 2 8 7 4 \\mathrm{kJ} \\end{array}",
+    "reactants": [
+      {
+        "formula": "C4H10",
+        "clean_text": "C4H10",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "C4H10",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "13/2 O2",
+        "coefficient": "13/2",
+        "charge": null,
+        "state": "g",
+        "display": "O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CO2",
+        "clean_text": "4 CO2",
+        "coefficient": "4",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "5 H2O",
+        "coefficient": "5",
+        "charge": null,
+        "state": "l",
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": -2874.0,
+      "heat_nature": "EXOTHERMIC",
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_056",
+    "formula_id": "BAI_19_EQ1",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_04_U_01_CAU_HOI_BAI_TAP",
+    "lesson": "Bài 19",
+    "page": 94,
+    "clean_equation": "H2O2 -> H2O + 1/2 O2",
+    "raw_latex": "\\mathrm{H} _ {2} \\mathrm{O} _ {2} \\longrightarrow \\mathrm{H} _ {2} \\mathrm{O} + \\frac {1}{2} \\mathrm{O} _ {2}",
+    "reactants": [
+      {
+        "formula": "H2O2",
+        "clean_text": "H2O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "1/2 O2",
+        "coefficient": "1/2",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_057",
+    "formula_id": "BAI_19_EQ4",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_04_U_05_EM_CO_BIET",
+    "lesson": "Bài 19",
+    "page": 95,
+    "clean_equation": "N2 + 3 H2 -> 2 NH3",
+    "raw_latex": "\\mathrm{N} _ {2} + 3 \\mathrm{H} _ {2} \\longrightarrow 2 \\mathrm{NH} _ {3}",
+    "reactants": [
+      {
+        "formula": "N2",
+        "clean_text": "N2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "N2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2",
+        "clean_text": "3 H2",
+        "coefficient": "3",
+        "charge": null,
+        "state": null,
+        "display": "H2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NH3",
+        "clean_text": "2 NH3",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NH3",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_058",
+    "formula_id": "BAI_19_EQ10",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_05_U_01_MO_DAU",
+    "lesson": "Bài 19",
+    "page": 95,
+    "clean_equation": "2 NO + 2 H2 -> N2 + 2 H2O",
+    "raw_latex": "2 \\mathrm{NO} + 2 \\mathrm{H} _ {2} \\longrightarrow \\mathrm{N} _ {2} + 2 \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "NO",
+        "clean_text": "2 NO",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NO",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2",
+        "clean_text": "2 H2",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "N2",
+        "clean_text": "N2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "N2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_059",
+    "formula_id": "BAI_19_EQ11",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_05_U_01_MO_DAU",
+    "lesson": "Bài 19",
+    "page": 96,
+    "clean_equation": "Na2S2O3 + H2SO4 -> Na2SO4 + S + SO2 + H2O",
+    "raw_latex": "\\mathrm{Na} _ {2} \\mathrm{S} _ {2} \\mathrm{O} _ {3} + \\mathrm{H} _ {2} \\mathrm{SO} _ {4} \\longrightarrow \\mathrm{Na} _ {2} \\mathrm{SO} _ {4} + \\mathrm{S} + \\mathrm{SO} _ {2} + \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "Na2S2O3",
+        "clean_text": "Na2S2O3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Na2S2O3",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2SO4",
+        "clean_text": "H2SO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2SO4",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Na2SO4",
+        "clean_text": "Na2SO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Na2SO4",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "S",
+        "clean_text": "S",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "S",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "SO2",
+        "clean_text": "SO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "SO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_060",
+    "formula_id": "BAI_19_EQ15",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_05_U_01_MO_DAU",
+    "lesson": "Bài 19",
+    "page": 97,
+    "clean_equation": "CO + Cl2 -> COCl2",
+    "raw_latex": "\\mathrm{CO} + \\mathrm{Cl} _ {2} \\longrightarrow \\mathrm{COCl} _ {2}",
+    "reactants": [
+      {
+        "formula": "CO",
+        "clean_text": "CO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "Cl2",
+        "clean_text": "Cl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Cl2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "COCl2",
+        "clean_text": "COCl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "COCl2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_061",
+    "formula_id": "BAI_19_EQ17",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_07_U_01_MO_DAU",
+    "lesson": "Bài 19",
+    "page": 98,
+    "clean_equation": "N2 + 3 H2 -> 2 NH3 (t° , xúc tác)",
+    "raw_latex": "\\mathrm{N} _ {2} (\\mathrm{g}) + 3 \\mathrm{H} _ {2} (\\mathrm{g}) \\xrightarrow {\\text {t} ^ {\\circ} , \\text {xúc tác}} 2 \\mathrm{NH} _ {3} (\\mathrm{g})\\tag{1}",
+    "reactants": [
+      {
+        "formula": "N2",
+        "clean_text": "N2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "N2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2",
+        "clean_text": "3 H2",
+        "coefficient": "3",
+        "charge": null,
+        "state": "g",
+        "display": "H2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NH3",
+        "clean_text": "2 NH3",
+        "coefficient": "2",
+        "charge": null,
+        "state": "g",
+        "display": "NH3",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t° , xúc tác",
+      "catalyst": null,
+      "raw_condition": "t° , xúc tác"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_062",
+    "formula_id": "BAI_19_EQ18",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_07_U_01_MO_DAU",
+    "lesson": "Bài 19",
+    "page": 98,
+    "clean_equation": "CO2 + Ca(OH)2 -> CaCO3 + H2O",
+    "raw_latex": "\\mathrm{CO} _ {2} (\\mathrm{g}) + \\mathrm{Ca} (\\mathrm{OH}) _ {2} (\\mathrm{aq}) \\longrightarrow \\mathrm{CaCO} _ {3} (\\mathrm{s}) + \\mathrm{H} _ {2} \\mathrm{O} (l)\\tag{2}",
+    "reactants": [
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "g",
+        "display": "CO2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "Ca(OH)2",
+        "clean_text": "Ca(OH)2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "aq",
+        "display": "Ca(OH)2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CaCO3",
+        "clean_text": "CaCO3",
+        "coefficient": "1",
+        "charge": null,
+        "state": "s",
+        "display": "CaCO3",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": "l",
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_063",
+    "formula_id": "BAI_19_EQ19",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_07_U_01_MO_DAU",
+    "lesson": "Bài 19",
+    "page": 98,
+    "clean_equation": "SiO2 + CaO -> CaSiO3",
+    "raw_latex": "\\mathrm{SiO} _ {2} (\\mathrm{s}) + \\mathrm{CaO} (\\mathrm{s}) \\longrightarrow \\mathrm{CaSiO} _ {3} (\\mathrm{s})\\tag{3}",
+    "reactants": [
+      {
+        "formula": "SiO2",
+        "clean_text": "SiO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "s",
+        "display": "SiO2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "CaO",
+        "clean_text": "CaO",
+        "coefficient": "1",
+        "charge": null,
+        "state": "s",
+        "display": "CaO",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CaSiO3",
+        "clean_text": "CaSiO3",
+        "coefficient": "1",
+        "charge": null,
+        "state": "s",
+        "display": "CaSiO3",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_064",
+    "formula_id": "BAI_19_EQ20",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_07_U_01_MO_DAU",
+    "lesson": "Bài 19",
+    "page": 98,
+    "clean_equation": "BaCl2 + H2SO4 -> BaSO4 + 2 HCl",
+    "raw_latex": "\\mathrm{BaCl} _ {2} (\\mathrm{aq}) + \\mathrm{H} _ {2} \\mathrm{SO} _ {4} (\\mathrm{aq}) \\longrightarrow \\mathrm{BaSO} _ {4} (\\mathrm{s}) + 2 \\mathrm{HCl} (\\mathrm{aq})\\tag{4}",
+    "reactants": [
+      {
+        "formula": "BaCl2",
+        "clean_text": "BaCl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": "aq",
+        "display": "BaCl2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2SO4",
+        "clean_text": "H2SO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": "aq",
+        "display": "H2SO4",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "BaSO4",
+        "clean_text": "BaSO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": "s",
+        "display": "BaSO4",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "HCl",
+        "clean_text": "2 HCl",
+        "coefficient": "2",
+        "charge": null,
+        "state": "aq",
+        "display": "HCl",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_065",
+    "formula_id": "BAI_19_EQ21",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_08_U_01_HOAT_DONG",
+    "lesson": "Bài 19",
+    "page": 98,
+    "clean_equation": "Mg + 2 H2O -> Mg(OH)2 + H2",
+    "raw_latex": "\\mathrm{Mg} + 2 \\mathrm{H} _ {2} \\mathrm{O} \\longrightarrow \\mathrm{Mg} (\\mathrm{OH}) _ {2} + \\mathrm{H} _ {2} \\uparrow",
+    "reactants": [
+      {
+        "formula": "Mg",
+        "clean_text": "Mg",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Mg",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Mg(OH)2",
+        "clean_text": "Mg(OH)2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Mg(OH)2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2",
+        "clean_text": "H2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_066",
+    "formula_id": "BAI_19_EQ23",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_08_U_01_HOAT_DONG",
+    "lesson": "Bài 19",
+    "page": 98,
+    "clean_equation": "CH3COCH3 + I2 -> CH3COCH2I + HI",
+    "raw_latex": "\\mathrm{CH} _ {3} \\mathrm{COCH} _ {3} + \\mathrm{I} _ {2} \\longrightarrow \\mathrm{CH} _ {3} \\mathrm{COCH} _ {2} \\mathrm{I} + \\mathrm{HI}",
+    "reactants": [
+      {
+        "formula": "CH3COCH3",
+        "clean_text": "CH3COCH3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CH3COCH3",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "I2",
+        "clean_text": "I2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "I2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CH3COCH2I",
+        "clean_text": "CH3COCH2I",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CH3COCH2I",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "HI",
+        "clean_text": "HI",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "HI",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_067",
+    "formula_id": "BAI_19_EQ24",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_10_U_01_HOAT_DONG",
+    "lesson": "Bài 19",
+    "page": 99,
+    "clean_equation": "CaCO3 + 2 HCl -> CaCl2 + CO2 + H2O",
+    "raw_latex": "\\mathrm{CaCO} _ {3} + 2 \\mathrm{HCl} \\longrightarrow \\mathrm{CaCl} _ {2} + \\mathrm{CO} _ {2} + \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "CaCO3",
+        "clean_text": "CaCO3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CaCO3",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "HCl",
+        "clean_text": "2 HCl",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "HCl",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CaCl2",
+        "clean_text": "CaCl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CaCl2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "CO2",
+        "clean_text": "CO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_068",
+    "formula_id": "BAI_19_EQ25",
+    "knowledge_point_id": "KP_20",
+    "pedagogical_unit_id": "LESSON_20_SEC_10_U_03_HOAT_DONG",
+    "lesson": "Bài 19",
+    "page": 100,
+    "clean_equation": "2 H2O2 -> 2 H2O + O2",
+    "raw_latex": "2 \\mathrm{H} _ {2} \\mathrm{O} _ {2} \\longrightarrow 2 \\mathrm{H} _ {2} \\mathrm{O} + \\mathrm{O} _ {2}",
+    "reactants": [
+      {
+        "formula": "H2O2",
+        "clean_text": "2 H2O2",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2O2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_069",
+    "formula_id": "BAI_21_EQ2",
+    "knowledge_point_id": "KP_22",
+    "pedagogical_unit_id": "LESSON_22_SEC_09_U_01_EM_CO_BIET",
+    "lesson": "Bài 21",
+    "page": 109,
+    "clean_equation": "2 Na + Cl2 -> 2 NaCl (t°)",
+    "raw_latex": "2 \\mathrm{Na} + \\mathrm{Cl} _ {2} \\xrightarrow {\\mathrm{t} ^ {\\circ}} 2 \\mathrm{NaCl}",
+    "reactants": [
+      {
+        "formula": "Na",
+        "clean_text": "2 Na",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "Na",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "Cl2",
+        "clean_text": "Cl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Cl2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NaCl",
+        "clean_text": "2 NaCl",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NaCl",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_070",
+    "formula_id": "BAI_21_EQ3",
+    "knowledge_point_id": "KP_22",
+    "pedagogical_unit_id": "LESSON_22_SEC_09_U_01_EM_CO_BIET",
+    "lesson": "Bài 21",
+    "page": 109,
+    "clean_equation": "2 Fe + 3 Cl2 -> 2 FeCl3 (t°)",
+    "raw_latex": "2 \\mathrm{Fe} + 3 \\mathrm{Cl} _ {2} \\xrightarrow {\\mathrm{t} ^ {\\circ}} 2 \\mathrm{FeCl} _ {3}",
+    "reactants": [
+      {
+        "formula": "Fe",
+        "clean_text": "2 Fe",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "Fe",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "Cl2",
+        "clean_text": "3 Cl2",
+        "coefficient": "3",
+        "charge": null,
+        "state": null,
+        "display": "Cl2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "FeCl3",
+        "clean_text": "2 FeCl3",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "FeCl3",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_071",
+    "formula_id": "BAI_21_EQ4",
+    "knowledge_point_id": "KP_22",
+    "pedagogical_unit_id": "LESSON_22_SEC_10_U_02_HOAT_DONG",
+    "lesson": "Bài 21",
+    "page": 110,
+    "clean_equation": "Cl2 + H2O <=> HCl + HClO",
+    "raw_latex": "\\mathrm{Cl} _ {2} + \\mathrm{H} _ {2} \\mathrm{O} \\rightleftharpoons \\mathrm{HCl} + \\mathrm{HClO}",
+    "reactants": [
+      {
+        "formula": "Cl2",
+        "clean_text": "Cl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Cl2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "HCl",
+        "clean_text": "HCl",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "HCl",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "HClO",
+        "clean_text": "HClO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "HClO",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_072",
+    "formula_id": "BAI_21_EQ5",
+    "knowledge_point_id": "KP_22",
+    "pedagogical_unit_id": "LESSON_22_SEC_10_U_03_EM_CO_BIET",
+    "lesson": "Bài 21",
+    "page": 110,
+    "clean_equation": "2 F2 + 2 H2O -> 4 HF + O2",
+    "raw_latex": "2 \\mathrm{F} _ {2} + 2 \\mathrm{H} _ {2} \\mathrm{O} \\rightarrow 4 \\mathrm{HF} + \\mathrm{O} _ {2}",
+    "reactants": [
+      {
+        "formula": "F2",
+        "clean_text": "2 F2",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "F2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "HF",
+        "clean_text": "4 HF",
+        "coefficient": "4",
+        "charge": null,
+        "state": null,
+        "display": "HF",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "O2",
+        "clean_text": "O2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "O2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_073",
+    "formula_id": "BAI_21_EQ6",
+    "knowledge_point_id": "KP_22",
+    "pedagogical_unit_id": "LESSON_22_SEC_12_U_01_HOAT_DONG",
+    "lesson": "Bài 21",
+    "page": 110,
+    "clean_equation": "Cl2 + 2 NaOH -> NaCl + NaClO + H2O",
+    "raw_latex": "\\mathrm{Cl} _ {2} + 2 \\mathrm{NaOH} \\longrightarrow \\mathrm{NaCl} + \\mathrm{NaClO} + \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "Cl2",
+        "clean_text": "Cl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Cl2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "NaOH",
+        "clean_text": "2 NaOH",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NaOH",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NaCl",
+        "clean_text": "NaCl",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "NaCl",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "NaClO",
+        "clean_text": "NaClO",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "NaClO",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "H2O",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_074",
+    "formula_id": "BAI_21_EQ7",
+    "knowledge_point_id": "KP_22",
+    "pedagogical_unit_id": "LESSON_22_SEC_12_U_01_HOAT_DONG",
+    "lesson": "Bài 21",
+    "page": 110,
+    "clean_equation": "3 Cl2 + 6 KOH -> 5 KCl + KClO3 + 3 H2O (t°)",
+    "raw_latex": "3 \\mathrm{Cl} _ {2} + 6 \\mathrm{KOH} \\xrightarrow {\\mathrm{t} ^ {\\circ}} 5 \\mathrm{KCl} + \\mathrm{KClO} _ {3} + 3 \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "Cl2",
+        "clean_text": "3 Cl2",
+        "coefficient": "3",
+        "charge": null,
+        "state": null,
+        "display": "Cl2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "KOH",
+        "clean_text": "6 KOH",
+        "coefficient": "6",
+        "charge": null,
+        "state": null,
+        "display": "KOH",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "KCl",
+        "clean_text": "5 KCl",
+        "coefficient": "5",
+        "charge": null,
+        "state": null,
+        "display": "KCl",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "KClO3",
+        "clean_text": "KClO3",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "KClO3",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "3 H2O",
+        "coefficient": "3",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_075",
+    "formula_id": "BAI_21_EQ8",
+    "knowledge_point_id": "KP_22",
+    "pedagogical_unit_id": "LESSON_22_SEC_13_U_01_MO_DAU",
+    "lesson": "Bài 21",
+    "page": 111,
+    "clean_equation": "Cl2 + 2 NaBr -> 2 NaCl + Br2",
+    "raw_latex": "\\mathrm{Cl} _ {2} + 2 \\mathrm{NaBr} \\longrightarrow 2 \\mathrm{NaCl} + \\mathrm{Br} _ {2}",
+    "reactants": [
+      {
+        "formula": "Cl2",
+        "clean_text": "Cl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Cl2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "NaBr",
+        "clean_text": "2 NaBr",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NaBr",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NaCl",
+        "clean_text": "2 NaCl",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NaCl",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "Br2",
+        "clean_text": "Br2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Br2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_076",
+    "formula_id": "BAI_21_EQ9",
+    "knowledge_point_id": "KP_22",
+    "pedagogical_unit_id": "LESSON_22_SEC_13_U_01_MO_DAU",
+    "lesson": "Bài 21",
+    "page": 111,
+    "clean_equation": "Br2 + 2 NaI -> 2 NaBr + I2",
+    "raw_latex": "\\mathrm{Br} _ {2} + 2 \\mathrm{NaI} \\longrightarrow 2 \\mathrm{NaBr} + \\mathrm{I} _ {2}",
+    "reactants": [
+      {
+        "formula": "Br2",
+        "clean_text": "Br2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Br2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "NaI",
+        "clean_text": "2 NaI",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NaI",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NaBr",
+        "clean_text": "2 NaBr",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NaBr",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "I2",
+        "clean_text": "I2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "I2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_077",
+    "formula_id": "BAI_21_EQ10",
+    "knowledge_point_id": "KP_22",
+    "pedagogical_unit_id": "LESSON_22_SEC_16_U_01_LY_THUYET",
+    "lesson": "Bài 21",
+    "page": 112,
+    "clean_equation": "MnO2 + 4 HCl -> MnCl2 + Cl2 + 2 H2O (t°)",
+    "raw_latex": "\\mathrm{MnO} _ {2} + 4 \\mathrm{HCl} (\\text {đặc}) \\xrightarrow {\\mathrm{t} ^ {\\circ}} \\mathrm{MnCl} _ {2} + \\mathrm{Cl} _ {2} + 2 \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "MnO2",
+        "clean_text": "MnO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "MnO2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "HCl",
+        "clean_text": "4 HCl",
+        "coefficient": "4",
+        "charge": null,
+        "state": null,
+        "display": "HCl",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "MnCl2",
+        "clean_text": "MnCl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "MnCl2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "Cl2",
+        "clean_text": "Cl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Cl2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_078",
+    "formula_id": "BAI_21_EQ11",
+    "knowledge_point_id": "KP_22",
+    "pedagogical_unit_id": "LESSON_22_SEC_16_U_01_LY_THUYET",
+    "lesson": "Bài 21",
+    "page": 112,
+    "clean_equation": "2 KMnO4 + 16 HCl -> 2 KCl + 2 MnCl2 + 5 Cl2 + 8 H2O",
+    "raw_latex": "2 \\mathrm{KMnO} _ {4} + 1 6 \\mathrm{HCl} (\\text {đặc}) \\longrightarrow 2 \\mathrm{KCl} + 2 \\mathrm{MnCl} _ {2} + 5 \\mathrm{Cl} _ {2} + 8 \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "KMnO4",
+        "clean_text": "2 KMnO4",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "KMnO4",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "HCl",
+        "clean_text": "16 HCl",
+        "coefficient": "16",
+        "charge": null,
+        "state": null,
+        "display": "HCl",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "KCl",
+        "clean_text": "2 KCl",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "KCl",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "MnCl2",
+        "clean_text": "2 MnCl2",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "MnCl2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "Cl2",
+        "clean_text": "5 Cl2",
+        "coefficient": "5",
+        "charge": null,
+        "state": null,
+        "display": "Cl2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "8 H2O",
+        "coefficient": "8",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_079",
+    "formula_id": "BAI_21_EQ12",
+    "knowledge_point_id": "KP_22",
+    "pedagogical_unit_id": "LESSON_22_SEC_16_U_01_LY_THUYET",
+    "lesson": "Bài 21",
+    "page": 112,
+    "clean_equation": "2 NaCl + 2 H2O -> 2 NaOH + H2 + Cl2 (điện phân dung dịch có màng ngăn xốp)",
+    "raw_latex": "2 \\mathrm{NaCl} + 2 \\mathrm{H} _ {2} \\mathrm{O} \\xrightarrow [ \\text {có   màng   ngăn   xốp } ]{\\text {điện phân dung dịch}} 2 \\mathrm{NaOH} + \\mathrm{H} _ {2} + \\mathrm{Cl} _ {2}",
+    "reactants": [
+      {
+        "formula": "NaCl",
+        "clean_text": "2 NaCl",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NaCl",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NaOH",
+        "clean_text": "2 NaOH",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NaOH",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2",
+        "clean_text": "H2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "Cl2",
+        "clean_text": "Cl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Cl2",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": "điện phân dung dịch có màng ngăn xốp"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_080",
+    "formula_id": "BAI_22_EQ4",
+    "knowledge_point_id": "KP_23",
+    "pedagogical_unit_id": "LESSON_23_SEC_09_U_01_HOAT_DONG",
+    "lesson": "Bài 22",
+    "page": 115,
+    "clean_equation": "CaF2 + H2SO4 -> CaSO4 + 2 HF",
+    "raw_latex": "\\mathrm{CaF} _ {2} + \\mathrm{H} _ {2} \\mathrm{SO} _ {4} (\\text {đặc}) \\longrightarrow \\mathrm{CaSO} _ {4} + 2 \\mathrm{HF}",
+    "reactants": [
+      {
+        "formula": "CaF2",
+        "clean_text": "CaF2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CaF2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2SO4",
+        "clean_text": "H2SO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2SO4",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "CaSO4",
+        "clean_text": "CaSO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "CaSO4",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "HF",
+        "clean_text": "2 HF",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "HF",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_081",
+    "formula_id": "BAI_22_EQ5",
+    "knowledge_point_id": "KP_23",
+    "pedagogical_unit_id": "LESSON_23_SEC_09_U_01_HOAT_DONG",
+    "lesson": "Bài 22",
+    "page": 115,
+    "clean_equation": "H2 + Cl2 -> 2 HCl (t°)",
+    "raw_latex": "\\mathrm{H} _ {2} + \\mathrm{Cl} _ {2} \\xrightarrow {\\mathrm{t} ^ {\\circ}} 2 \\mathrm{HCl}",
+    "reactants": [
+      {
+        "formula": "H2",
+        "clean_text": "H2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "Cl2",
+        "clean_text": "Cl2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Cl2",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "HCl",
+        "clean_text": "2 HCl",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "HCl",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": "t°",
+      "catalyst": null,
+      "raw_condition": "t°"
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_082",
+    "formula_id": "BAI_22_EQ6",
+    "knowledge_point_id": "KP_23",
+    "pedagogical_unit_id": "LESSON_23_SEC_09_U_01_HOAT_DONG",
+    "lesson": "Bài 22",
+    "page": 115,
+    "clean_equation": "NaCl + H2SO4 -> NaHSO4 + HCl",
+    "raw_latex": "\\mathrm{NaCl} + \\mathrm{H} _ {2} \\mathrm{SO} _ {4} (\\text {đặc}) \\longrightarrow \\mathrm{NaHSO} _ {4} + \\mathrm{HCl}",
+    "reactants": [
+      {
+        "formula": "NaCl",
+        "clean_text": "NaCl",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "NaCl",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2SO4",
+        "clean_text": "H2SO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2SO4",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "NaHSO4",
+        "clean_text": "NaHSO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "NaHSO4",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "HCl",
+        "clean_text": "HCl",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "HCl",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_083",
+    "formula_id": "BAI_22_EQ8",
+    "knowledge_point_id": "KP_23",
+    "pedagogical_unit_id": "LESSON_23_SEC_09_U_02_HOAT_DONG",
+    "lesson": "Bài 22",
+    "page": 116,
+    "clean_equation": "SiO2 + 4 HF -> SiF4 + 2 H2O",
+    "raw_latex": "\\mathrm{SiO} _ {2} + 4 \\mathrm{HF} \\longrightarrow \\mathrm{SiF} _ {4} + 2 \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "SiO2",
+        "clean_text": "SiO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "SiO2",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "HF",
+        "clean_text": "4 HF",
+        "coefficient": "4",
+        "charge": null,
+        "state": null,
+        "display": "HF",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "SiF4",
+        "clean_text": "SiF4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "SiF4",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_084",
+    "formula_id": "BAI_22_EQ9",
+    "knowledge_point_id": "KP_23",
+    "pedagogical_unit_id": "LESSON_23_SEC_09_U_03_HOAT_DONG",
+    "lesson": "Bài 22",
+    "page": 116,
+    "clean_equation": "2 NaBr + 2 H2SO4 -> Na2SO4 + Br2 + SO2 + 2 H2O",
+    "raw_latex": "2 \\mathrm{NaBr} + 2 \\mathrm{H} _ {2} \\mathrm{SO} _ {4} \\longrightarrow \\mathrm{Na} _ {2} \\mathrm{SO} _ {4} + \\mathrm{Br} _ {2} + \\mathrm{SO} _ {2} + 2 \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "NaBr",
+        "clean_text": "2 NaBr",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "NaBr",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2SO4",
+        "clean_text": "2 H2SO4",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2SO4",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Na2SO4",
+        "clean_text": "Na2SO4",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Na2SO4",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "Br2",
+        "clean_text": "Br2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "Br2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "SO2",
+        "clean_text": "SO2",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "SO2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "2 H2O",
+        "coefficient": "2",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  },
+  {
+    "reaction_id": "RXN_085",
+    "formula_id": "BAI_22_EQ10",
+    "knowledge_point_id": "KP_23",
+    "pedagogical_unit_id": "LESSON_23_SEC_09_U_03_HOAT_DONG",
+    "lesson": "Bài 22",
+    "page": 116,
+    "clean_equation": "8 NaI + 5 H2SO4 -> 4 Na2SO4 + 4 I2 + H2S + 4 H2O",
+    "raw_latex": "8 \\mathrm{NaI} + 5 \\mathrm{H} _ {2} \\mathrm{SO} _ {4} \\longrightarrow 4 \\mathrm{Na} _ {2} \\mathrm{SO} _ {4} + 4 \\mathrm{I} _ {2} + \\mathrm{H} _ {2} \\mathrm{S} + 4 \\mathrm{H} _ {2} \\mathrm{O}",
+    "reactants": [
+      {
+        "formula": "NaI",
+        "clean_text": "8 NaI",
+        "coefficient": "8",
+        "charge": null,
+        "state": null,
+        "display": "NaI",
+        "role": "REACTANT"
+      },
+      {
+        "formula": "H2SO4",
+        "clean_text": "5 H2SO4",
+        "coefficient": "5",
+        "charge": null,
+        "state": null,
+        "display": "H2SO4",
+        "role": "REACTANT"
+      }
+    ],
+    "products": [
+      {
+        "formula": "Na2SO4",
+        "clean_text": "4 Na2SO4",
+        "coefficient": "4",
+        "charge": null,
+        "state": null,
+        "display": "Na2SO4",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "I2",
+        "clean_text": "4 I2",
+        "coefficient": "4",
+        "charge": null,
+        "state": null,
+        "display": "I2",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2S",
+        "clean_text": "H2S",
+        "coefficient": "1",
+        "charge": null,
+        "state": null,
+        "display": "H2S",
+        "role": "PRODUCT"
+      },
+      {
+        "formula": "H2O",
+        "clean_text": "4 H2O",
+        "coefficient": "4",
+        "charge": null,
+        "state": null,
+        "display": "H2O",
+        "role": "PRODUCT"
+      }
+    ],
+    "conditions": {
+      "temperature": null,
+      "catalyst": null,
+      "raw_condition": null
+    },
+    "thermodynamics": {
+      "enthalpy_kJ": null,
+      "heat_nature": null,
+      "is_redox": false
+    }
+  }
+]

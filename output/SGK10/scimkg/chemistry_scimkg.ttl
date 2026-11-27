@@ -1,0 +1,510 @@
+@prefix : <http://scimkg.education.vn/chemistry/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# ── Ultra-Scale Multimodal Knowledge Graph for Vietnamese Grade 10 Chemistry ──
+
+:ELEM_H a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_He a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Li a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Be a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_B a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_C a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_N a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_O a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_F a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Ne a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Na a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Mg a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Al a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Si a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_P a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_S a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Cl a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Ar a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_K a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Ca a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Sc a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Ti a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_V a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Cr a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Mn a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Fe a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Co a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Ni a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Cu a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Zn a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Ga a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Ge a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_As a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Se a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Br a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Kr a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Rb a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Sr a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Ag a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_I a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Xe a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Cs a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Ba a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Au a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Hg a :ChemicalElement ;
+    :page 1 .
+
+:ELEM_Pb a :ChemicalElement ;
+    :page 1 .
+
+:LESSON_01 a :Lesson ;
+    :page 1 .
+
+:KP_01 a :KnowledgePoint ;
+    rdfs:label "Bài học"@vi ;
+    :page 1 .
+
+:LESSON_01_SEC_01 a :Section ;
+    rdfs:label "Giới thiệu"@vi ;
+    :page 1 .
+
+:LESSON_01_SEC_01_U_01_GIOI_THIEU a :PedagogicalUnit ;
+    :page 1 .
+
+:LESSON_01_SEC_02 a :Section ;
+    rdfs:label "EM CÓ THỂ"@vi ;
+    :page 2 .
+
+:LESSON_01_SEC_02_U_01_EM_CO_THE a :PedagogicalUnit ;
+    :page 2 .
+
+:LESSON_01_SEC_03 a :Section ;
+    rdfs:label "EM CÓ BIẾT"@vi ;
+    :page 4 .
+
+:LESSON_01_SEC_03_U_01_EM_CO_BIET a :PedagogicalUnit ;
+    :page 4 .
+
+:LESSON_01_SEC_04 a :Section ;
+    rdfs:label "MỤC TIÊU"@vi ;
+    :page 7 .
+
+:LESSON_01_SEC_04_U_01_MUC_TIEU a :PedagogicalUnit ;
+    :page 7 .
+
+:LESSON_01_SEC_05 a :Section ;
+    rdfs:label "MỞ ĐẦU"@vi ;
+    :page 7 .
+
+:LESSON_01_SEC_05_U_01_MO_DAU a :PedagogicalUnit ;
+    :page 7 .
+
+:LESSON_01_SEC_06 a :Section ;
+    rdfs:label "MỞ ĐẦU"@vi ;
+    :page 8 .
+
+:LESSON_01_SEC_06_U_01_MO_DAU a :PedagogicalUnit ;
+    :page 8 .
+
+:LESSON_01_SEC_07 a :Section ;
+    rdfs:label "MỞ ĐẦU"@vi ;
+    :page 9 .
+
+:LESSON_01_SEC_07_U_01_MO_DAU a :PedagogicalUnit ;
+    :page 9 .
+
+:LESSON_01_SEC_08 a :Section ;
+    rdfs:label "EM CÓ BIẾT"@vi ;
+    :page 9 .
+
+:LESSON_01_SEC_08_U_01_EM_CO_BIET a :PedagogicalUnit ;
+    :page 9 .
+
+:LESSON_01_SEC_09 a :Section ;
+    rdfs:label "EM ĐÃ HỌC"@vi ;
+    :page 12 .
+
+:LESSON_01_SEC_09_U_01_EM_DA_HOC a :PedagogicalUnit ;
+    :page 12 .
+
+:LESSON_01_SEC_10 a :Section ;
+    rdfs:label "EM CÓ THỂ"@vi ;
+    :page 12 .
+
+:LESSON_01_SEC_10_U_01_EM_CO_THE a :PedagogicalUnit ;
+    :page 12 .
+
+:LESSON_01_SEC_11 a :Section ;
+    rdfs:label "EM CÓ BIẾT"@vi ;
+    :page 13 .
+
+:LESSON_01_SEC_11_U_01_EM_CO_BIET a :PedagogicalUnit ;
+    :page 13 .
+
+:CHAP_2 a :Chapter ;
+    rdfs:label "Chương 1. Cấu tạo nguyên tử"@vi ;
+    :page 1 .
+
+:LESSON_02 a :Lesson ;
+    rdfs:label "Thành phần của nguyên tử"@vi ;
+    :page 14 .
+
+:KP_02 a :KnowledgePoint ;
+    rdfs:label "Bài 1: Thành phần của nguyên tử"@vi ;
+    :page 14 .
+
+:LESSON_02_SEC_01 a :Section ;
+    rdfs:label "Giới thiệu"@vi ;
+    :page 14 .
+
+:LESSON_02_SEC_01_U_01_GIOI_THIEU a :PedagogicalUnit ;
+    :page 1 .
+
+:LESSON_02_SEC_02 a :Section ;
+    rdfs:label "MỤC TIÊU"@vi ;
+    :page 14 .
+
+:LESSON_02_SEC_02_U_01_MUC_TIEU a :PedagogicalUnit ;
+    :page 14 .
+
+:LESSON_02_SEC_03 a :Section ;
+    rdfs:label "Nội dung chính"@vi ;
+    :page 14 .
+
+:LESSON_02_SEC_03_U_01_HOAT_DONG a :PedagogicalUnit ;
+    :page 1 .
+
+:LESSON_02_SEC_03_U_02_LY_THUYET a :PedagogicalUnit ;
+    :page 1 .
+
+:LESSON_02_SEC_04 a :Section ;
+    rdfs:label "MỞ ĐẦU"@vi ;
+    :page 15 .
+
+:LESSON_02_SEC_04_U_01_MO_DAU a :PedagogicalUnit ;
+    :page 15 .
+
+:LESSON_02_SEC_05 a :Section ;
+    rdfs:label "MỞ ĐẦU"@vi ;
+    :page 16 .
+
+:LESSON_02_SEC_05_U_01_MO_DAU a :PedagogicalUnit ;
+    :page 16 .
+
+:LESSON_02_SEC_06 a :Section ;
+    rdfs:label "MỞ ĐẦU"@vi ;
+    :page 17 .
+
+:LESSON_02_SEC_06_U_01_MO_DAU a :PedagogicalUnit ;
+    :page 17 .
+
+:LESSON_02_SEC_07 a :Section ;
+    rdfs:label "EM ĐÃ HỌC"@vi ;
+    :page 17 .
+
+:LESSON_02_SEC_07_U_01_EM_DA_HOC a :PedagogicalUnit ;
+    :page 17 .
+
+:LESSON_02_SEC_08 a :Section ;
+    rdfs:label "EM CÓ THỂ"@vi ;
+    :page 17 .
+
+:LESSON_02_SEC_08_U_01_EM_CO_THE a :PedagogicalUnit ;
+    :page 17 .
+
+:LESSON_03 a :Lesson ;
+    rdfs:label "Nguyên tố hoá học"@vi ;
+    :page 18 .
+
+:KP_03 a :KnowledgePoint ;
+    rdfs:label "Bài 2: Nguyên tố hoá học"@vi ;
+    :page 18 .
+
+:LESSON_03_SEC_01 a :Section ;
+    rdfs:label "Giới thiệu"@vi ;
+    :page 18 .
+
+:LESSON_03_SEC_01_U_01_GIOI_THIEU a :PedagogicalUnit ;
+    :page 1 .
+
+:LESSON_03_SEC_02 a :Section ;
+    rdfs:label "MỤC TIÊU"@vi ;
+    :page 18 .
+
+:LESSON_03_SEC_02_U_01_MUC_TIEU a :PedagogicalUnit ;
+    :page 18 .
+
+:LESSON_03_SEC_03 a :Section ;
+    rdfs:label "MỞ ĐẦU"@vi ;
+    :page 18 .
+
+:LESSON_03_SEC_03_U_01_MO_DAU a :PedagogicalUnit ;
+    :page 18 .
+
+:LESSON_03_SEC_04 a :Section ;
+    rdfs:label "EM CÓ BIẾT"@vi ;
+    :page 18 .
+
+:LESSON_03_SEC_04_U_01_EM_CO_BIET a :PedagogicalUnit ;
+    :page 18 .
+
+:LESSON_03_SEC_05 a :Section ;
+    rdfs:label "MỞ ĐẦU"@vi ;
+    :page 18 .
+
+:LESSON_03_SEC_05_U_01_MO_DAU a :PedagogicalUnit ;
+    :page 18 .
+
+:LESSON_03_SEC_06 a :Section ;
+    rdfs:label "EM CÓ BIẾT"@vi ;
+    :page 18 .
+
+:LESSON_03_SEC_06_U_01_EM_CO_BIET a :PedagogicalUnit ;
+    :page 18 .
+
+:LESSON_03_SEC_07 a :Section ;
+    rdfs:label "EM CÓ BIẾT"@vi ;
+    :page 19 .
+
+:LESSON_03_SEC_07_U_01_EM_CO_BIET a :PedagogicalUnit ;
+    :page 19 .
+
+:LESSON_03_SEC_08 a :Section ;
+    rdfs:label "MỞ ĐẦU"@vi ;
+    :page 19 .
+
+:LESSON_03_SEC_08_U_01_MO_DAU a :PedagogicalUnit ;
+    :page 19 .
+
+:LESSON_03_SEC_09 a :Section ;
+    rdfs:label "MỞ ĐẦU"@vi ;
+    :page 19 .
+
+:LESSON_03_SEC_09_U_01_MO_DAU a :PedagogicalUnit ;
+    :page 19 .
+
+:LESSON_03_SEC_10 a :Section ;
+    rdfs:label "EM ĐÃ HỌC"@vi ;
+    :page 21 .
+
+:LESSON_03_SEC_10_U_01_EM_DA_HOC a :PedagogicalUnit ;
+    :page 21 .
+
+:LESSON_03_SEC_11 a :Section ;
+    rdfs:label "EM CÓ THỂ"@vi ;
+    :page 21 .
+
+:LESSON_03_SEC_11_U_01_EM_CO_THE a :PedagogicalUnit ;
+    :page 21 .
+
+:LESSON_04 a :Lesson ;
+    rdfs:label "Cấu trúc lớp vỏ electron nguyên tử"@vi ;
+    :page 22 .
+
+:KP_04 a :KnowledgePoint ;
+    rdfs:label "Bài 3: Cấu trúc lớp vỏ electron nguyên tử"@vi ;
+    :page 22 .
+
+:LESSON_04_SEC_01 a :Section ;
+    rdfs:label "Giới thiệu"@vi ;
+    :page 22 .
+
+:LESSON_04_SEC_01_U_01_GIOI_THIEU a :PedagogicalUnit ;
+    :page 1 .
+
+:LESSON_04_SEC_02 a :Section ;
+    rdfs:label "MỤC TIÊU"@vi ;
+    :page 22 .
+
+:LESSON_04_SEC_02_U_01_MUC_TIEU a :PedagogicalUnit ;
+    :page 22 .
+
+:LESSON_04_SEC_03 a :Section ;
+    rdfs:label "MỞ ĐẦU"@vi ;
+    :page 23 .
+
+:LESSON_04_SEC_03_U_01_MO_DAU a :PedagogicalUnit ;
+    :page 23 .
+
+:LESSON_04_SEC_04 a :Section ;
+    rdfs:label "Nội dung chính"@vi ;
+    :page 22 .
+
+:LESSON_04_SEC_04_U_01_HOAT_DONG a :PedagogicalUnit ;
+    :page 1 .
+
+:LESSON_04_SEC_04_U_02_CAU_HOI_BAI_TAP a :PedagogicalUnit ;
+    :page 1 .
+
+:LESSON_04_SEC_04_U_03_LY_THUYET a :PedagogicalUnit ;
+    :page 1 .
+
+:LESSON_04_SEC_05 a :Section ;
+    rdfs:label "MỞ ĐẦU"@vi ;
+    :page 25 .
+
+:LESSON_04_SEC_05_U_01_MO_DAU a :PedagogicalUnit ;
+    :page 25 .
+
+:LESSON_04_SEC_06 a :Section ;
+    rdfs:label "Nội dung chính"@vi ;
+    :page 22 .
+
+:LESSON_04_SEC_06_U_01_HOAT_DONG a :PedagogicalUnit ;
+    :page 1 .
+
+:LESSON_04_SEC_07 a :Section ;
+    rdfs:label "EM ĐÃ HỌC"@vi ;
+    :page 26 .
+
+:LESSON_04_SEC_07_U_01_EM_DA_HOC a :PedagogicalUnit ;
+    :page 26 .
+
+:LESSON_04_SEC_08 a :Section ;
+    rdfs:label "EM CÓ THỂ"@vi ;
+    :page 26 .
+
+:LESSON_04_SEC_08_U_01_EM_CO_THE a :PedagogicalUnit ;
+    :page 26 .
+
+:LESSON_05 a :Lesson ;
+    rdfs:label "Ôn tập chương 1"@vi ;
+    :page 27 .
+
+:KP_05 a :KnowledgePoint ;
+    rdfs:label "Bài 4: Ôn tập chương 1"@vi ;
+    :page 27 .
+
+:LESSON_05_SEC_01 a :Section ;
+    rdfs:label "Giới thiệu"@vi ;
+    :page 27 .
+
+:LESSON_05_SEC_01_U_01_GIOI_THIEU a :PedagogicalUnit ;
+    :page 1 .
+
+:LESSON_05_SEC_02 a :Section ;
+    rdfs:label "EM ĐÃ HỌC"@vi ;
+    :page 27 .
+
+:LESSON_05_SEC_02_U_01_EM_DA_HOC a :PedagogicalUnit ;
+    :page 27 .
+
+:LESSON_05_SEC_03 a :Section ;
+    rdfs:label "EM ĐÃ HỌC"@vi ;
+    :page 27 .
+
+:LESSON_05_SEC_03_U_01_EM_DA_HOC a :PedagogicalUnit ;
+    :page 27 .
+
+:LESSON_05_SEC_04 a :Section ;
+    rdfs:label "EM ĐÃ HỌC"@vi ;
+    :page 27 .
+
+:LESSON_05_SEC_04_U_01_EM_DA_HOC a :PedagogicalUnit ;
+    :page 27 .
+
+:LESSON_05_SEC_05 a :Section ;
+    rdfs:label "EM ĐÃ HỌC"@vi ;
+    :page 27 .
+
+:LESSON_05_SEC_05_U_01_EM_DA_HOC a :PedagogicalUnit ;
+    :page 27 .
+
+:LESSON_05_SEC_06 a :Section ;
+    rdfs:label "EM ĐÃ HỌC"@vi ;
+    :page 27 .
+
+:LESSON_05_SEC_06_U_01_EM_DA_HOC a :PedagogicalUnit ;
+    :page 27 .
+
+:LESSON_05_SEC_07 a :Section ;
+    rdfs:label "EM CÓ BIẾT"@vi ;
+    :page 29 .
+
+:LESSON_05_SEC_07_U_01_EM_CO_BIET a :PedagogicalUnit ;
+    :page 29 .

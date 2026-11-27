@@ -1,0 +1,146 @@
+[
+  {
+    "KnowledgePointID": "KP_01",
+    "KnowledgePoint": "Bài học",
+    "Chapter": "",
+    "Page": 1
+  },
+  {
+    "KnowledgePointID": "KP_02",
+    "KnowledgePoint": "Bài 1: Thành phần của nguyên tử",
+    "Chapter": "Chương 1. Cấu tạo nguyên tử",
+    "Page": 14
+  },
+  {
+    "KnowledgePointID": "KP_03",
+    "KnowledgePoint": "Bài 2: Nguyên tố hoá học",
+    "Chapter": "Chương 1. Cấu tạo nguyên tử",
+    "Page": 18
+  },
+  {
+    "KnowledgePointID": "KP_04",
+    "KnowledgePoint": "Bài 3: Cấu trúc lớp vỏ electron nguyên tử",
+    "Chapter": "Chương 1. Cấu tạo nguyên tử",
+    "Page": 22
+  },
+  {
+    "KnowledgePointID": "KP_05",
+    "KnowledgePoint": "Bài 4: Ôn tập chương 1",
+    "Chapter": "Chương 1. Cấu tạo nguyên tử",
+    "Page": 27
+  },
+  {
+    "KnowledgePointID": "KP_06",
+    "KnowledgePoint": "Bài 5: Cấu tạo của bảng tuần hoàn các nguyên tố hoá học",
+    "Chapter": "Chương 2. Bảng tuần hoàn các nguyên tố hoá học và định luật tuần hoàn",
+    "Page": 31
+  },
+  {
+    "KnowledgePointID": "KP_07",
+    "KnowledgePoint": "Bài 6: Xu hướng biến đổi một số tính chất của nguyên tử các nguyên tố trong một chu kì và trong một nhóm",
+    "Chapter": "Chương 2. Bảng tuần hoàn các nguyên tố hoá học và định luật tuần hoàn",
+    "Page": 35
+  },
+  {
+    "KnowledgePointID": "KP_08",
+    "KnowledgePoint": "Bài 7: Xu hướng biến đổi thành phần và một số tính chất của hợp chất trong một chu kì",
+    "Chapter": "Chương 2. Bảng tuần hoàn các nguyên tố hoá học và định luật tuần hoàn",
+    "Page": 41
+  },
+  {
+    "KnowledgePointID": "KP_09",
+    "KnowledgePoint": "Bài 8: Định luật tuần hoàn. Ý nghĩa của bảng tuần hoàn các nguyên tố hoá học",
+    "Chapter": "Chương 2. Bảng tuần hoàn các nguyên tố hoá học và định luật tuần hoàn",
+    "Page": 44
+  },
+  {
+    "KnowledgePointID": "KP_10",
+    "KnowledgePoint": "Bài 9: Ôn tập chương 2",
+    "Chapter": "Chương 2. Bảng tuần hoàn các nguyên tố hoá học và định luật tuần hoàn",
+    "Page": 46
+  },
+  {
+    "KnowledgePointID": "KP_11",
+    "KnowledgePoint": "Bài 10: Quy tắc octet",
+    "Chapter": "Chương 3. Liên kết hoá học",
+    "Page": 50
+  },
+  {
+    "KnowledgePointID": "KP_12",
+    "KnowledgePoint": "Bài 11: Liên kết ion",
+    "Chapter": "Chương 3. Liên kết hoá học",
+    "Page": 52
+  },
+  {
+    "KnowledgePointID": "KP_13",
+    "KnowledgePoint": "Bài 12: Liên kết cộng hoá trị",
+    "Chapter": "Chương 3. Liên kết hoá học",
+    "Page": 56
+  },
+  {
+    "KnowledgePointID": "KP_14",
+    "KnowledgePoint": "Bài 13: Liên kết hydrogen và tương tác van der Waals",
+    "Chapter": "Chương 3. Liên kết hoá học",
+    "Page": 65
+  },
+  {
+    "KnowledgePointID": "KP_15",
+    "KnowledgePoint": "Bài 14: Ôn tập chương 3",
+    "Chapter": "Chương 3. Liên kết hoá học",
+    "Page": 69
+  },
+  {
+    "KnowledgePointID": "KP_16",
+    "KnowledgePoint": "Bài 15: Phản ứng oxi hoá - khử",
+    "Chapter": "Chương 4. Phản ứng oxi hoá - khử",
+    "Page": 72
+  },
+  {
+    "KnowledgePointID": "KP_17",
+    "KnowledgePoint": "Bài 16: Ôn tập chương 4",
+    "Chapter": "Chương 4. Phản ứng oxi hoá - khử",
+    "Page": 79
+  },
+  {
+    "KnowledgePointID": "KP_18",
+    "KnowledgePoint": "Bài 17: Biến thiên enthalpy trong các phản ứng hoá học",
+    "Chapter": "Chương 5. Năng lượng hoá học",
+    "Page": 82
+  },
+  {
+    "KnowledgePointID": "KP_19",
+    "KnowledgePoint": "Bài 18: Ôn tập chương 5",
+    "Chapter": "Chương 5. Năng lượng hoá học",
+    "Page": 90
+  },
+  {
+    "KnowledgePointID": "KP_20",
+    "KnowledgePoint": "Bài 19: Tốc độ phản ứng",
+    "Chapter": "Chương 6. Tốc độ phản ứng",
+    "Page": 93
+  },
+  {
+    "KnowledgePointID": "KP_21",
+    "KnowledgePoint": "Bài 20: Ôn tập chương 6",
+    "Chapter": "Chương 6. Tốc độ phản ứng",
+    "Page": 102
+  },
+  {
+    "KnowledgePointID": "KP_22",
+    "KnowledgePoint": "Bài 21: Nhóm halogen",
+    "Chapter": "Chương 7. Nguyên tố nhóm halogen",
+    "Page": 105
+  },
+  {
+    "KnowledgePointID": "KP_23",
+    "KnowledgePoint": "Bài 22: Hydrogen halide - Muối halide",
+    "Chapter": "Chương 7. Nguyên tố nhóm halogen",
+    "Page": 113
+  },
+  {
+    "KnowledgePointID": "KP_24",
+    "KnowledgePoint": "Bài 23: Ôn tập chương 7",
+    "Chapter": "Chương 7. Nguyên tố nhóm halogen",
+    "Page": 118
+  }
+]

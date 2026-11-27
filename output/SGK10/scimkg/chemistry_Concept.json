@@ -1,0 +1,170 @@
+[
+  {
+    "id": "CONCEPT_001",
+    "concept": "Hoá học",
+    "knowledgePointID": "KP_01",
+    "explanation": "Khoa học nghiên cứu về thành phần, cấu trúc, tính chất và sự biến đổi của các chất cũng như các ứng dụng của chúng trong đời sống và sản xuất."
+  },
+  {
+    "id": "CONCEPT_002",
+    "concept": "Chất xúc tác",
+    "knowledgePointID": "KP_19",
+    "explanation": "Chất làm tăng tốc độ phản ứng nhưng khối lượng và bản chất của chất không bị thay đổi sau khi phản ứng kết thúc."
+  },
+  {
+    "id": "CONCEPT_003",
+    "concept": "Đồng vị phóng xạ",
+    "knowledgePointID": "KP_02",
+    "explanation": "Dạng nguyên tử không bền của một nguyên tố hoá học mà hạt nhân có thể biến đổi thành hạt nhân khác và phát ra tia phóng xạ."
+  },
+  {
+    "id": "CONCEPT_004",
+    "concept": "Liên kết cho - nhận",
+    "knowledgePointID": "KP_12",
+    "explanation": "Liên kết được tạo thành giữa hai nguyên tử bằng các cặp electron dùng chung, các electron này chỉ do một nguyên tử đóng góp."
+  },
+  {
+    "id": "CONCEPT_005",
+    "concept": "Liên kết cộng hoá trị",
+    "knowledgePointID": "KP_12",
+    "explanation": "Liên kết giữa hai nguyên tử được tạo ra bằng sự dùng chung một hay nhiều cặp electron."
+  },
+  {
+    "id": "CONCEPT_006",
+    "concept": "Liên kết cộng hoá trị không phân cực",
+    "knowledgePointID": "KP_12",
+    "explanation": "Liên kết mà cặp electron dùng chung không bị lệch về phía nguyên tử nào."
+  },
+  {
+    "id": "CONCEPT_007",
+    "concept": "Liên kết cộng hoá trị phân cực",
+    "knowledgePointID": "KP_12",
+    "explanation": "Liên kết mà cặp electron chung lệch về phía nguyên tử có độ âm điện lớn hơn."
+  },
+  {
+    "id": "CONCEPT_008",
+    "concept": "Liên kết ion",
+    "knowledgePointID": "KP_11",
+    "explanation": "Liên kết được tạo thành do lực hút tĩnh điện giữa các ion mang điện tích trái dấu."
+  },
+  {
+    "id": "CONCEPT_009",
+    "concept": "Năng lượng hoạt hoá",
+    "knowledgePointID": "KP_19",
+    "explanation": "Năng lượng tối thiểu mà các chất phản ứng cần có để phản ứng hoá học có thể xảy ra được."
+  },
+  {
+    "id": "CONCEPT_010",
+    "concept": "Nguyên lí Pauli",
+    "knowledgePointID": "KP_03",
+    "explanation": "Trong một ô orbital có tối đa 2 electron, ngược nhau về chiều tự quay."
+  },
+  {
+    "id": "CONCEPT_011",
+    "concept": "Nguyên lí vững bền",
+    "knowledgePointID": "KP_03",
+    "explanation": "Ở trạng thái cơ bản, trong nguyên tử các electron chiếm lần lượt những orbital có mức năng lượng từ thấp đến cao."
+  },
+  {
+    "id": "CONCEPT_012",
+    "concept": "Nhiệt lượng kế",
+    "knowledgePointID": "KP_17",
+    "explanation": "Dụng cụ dùng để đo nhiệt lượng thu vào hoặc toả ra của một phản ứng hoá học."
+  },
+  {
+    "id": "CONCEPT_013",
+    "concept": "Phổ khối lượng",
+    "knowledgePointID": "KP_02",
+    "explanation": "Phương pháp ion hoá chất và sử dụng mối quan hệ giữa số ion với tỉ lệ khối lượng/điện tích nhằm xác định khối lượng nguyên tử hoặc phân tử."
+  },
+  {
+    "id": "CONCEPT_014",
+    "concept": "Phương trình nhiệt hoá học",
+    "knowledgePointID": "KP_17",
+    "explanation": "Phương trình hoá học có ghi đầy đủ trạng thái của các chất và biến thiên enthalpy của phản ứng."
+  },
+  {
+    "id": "CONCEPT_015",
+    "concept": "Quy tắc Hund",
+    "knowledgePointID": "KP_03",
+    "explanation": "Trong cùng một phân lớp, các electron phân bố trên các orbital sao cho số electron độc thân là tối đa và cùng chiều tự quay."
+  },
+  {
+    "id": "CONCEPT_016",
+    "concept": "Tinh thể",
+    "knowledgePointID": "KP_11",
+    "explanation": "Dạng rắn của chất trong đó các nguyên tử, ion hoặc phân tử được sắp xếp đều đặn theo một trật tự nhất định trong không gian."
+  },
+  {
+    "id": "CONCEPT_017",
+    "concept": "Nguyên tử",
+    "knowledgePointID": "KP_01",
+    "explanation": "Hạt vô cùng nhỏ, trung hoà về điện, gồm hạt nhân mang điện tích dương và lớp vỏ electron mang điện tích âm."
+  },
+  {
+    "id": "CONCEPT_018",
+    "concept": "Số khối",
+    "knowledgePointID": "KP_01",
+    "explanation": "Tổng số hạt proton (Z) và số hạt neutron (N) trong hạt nhân nguyên tử: A = Z + N."
+  },
+  {
+    "id": "CONCEPT_019",
+    "concept": "Quy tắc octet",
+    "knowledgePointID": "KP_10",
+    "explanation": "Quy tắc bát tử: nguyên tử có xu hướng nhường, nhận hoặc góp chung electron để đạt cấu hình bền vững 8 electron lớp ngoài cùng."
+  },
+  {
+    "id": "CONCEPT_020",
+    "concept": "Số oxi hoá",
+    "knowledgePointID": "KP_15",
+    "explanation": "Điện tích quy ước của nguyên tử trong phân tử khi coi tất cả các cặp electron liên kết chuyển hoàn toàn về nguyên tử có độ âm điện lớn hơn."
+  },
+  {
+    "id": "CONCEPT_021",
+    "concept": "Phản ứng oxi hoá - khử",
+    "knowledgePointID": "KP_15",
+    "explanation": "Phản ứng hoá học có sự chuyển dịch electron giữa các chất phản ứng, dẫn đến sự thay đổi số oxi hoá."
+  },
+  {
+    "id": "CONCEPT_022",
+    "concept": "Chất khử",
+    "knowledgePointID": "KP_15",
+    "explanation": "Chất nhường electron (chất bị oxi hoá), số oxi hoá tăng sau phản ứng."
+  },
+  {
+    "id": "CONCEPT_023",
+    "concept": "Chất oxi hoá",
+    "knowledgePointID": "KP_15",
+    "explanation": "Chất nhận electron (chất bị khử), số oxi hoá giảm sau phản ứng."
+  },
+  {
+    "id": "CONCEPT_024",
+    "concept": "Phản ứng toả nhiệt",
+    "knowledgePointID": "KP_17",
+    "explanation": "Phản ứng giải phóng năng lượng dưới dạng nhiệt ra môi trường xung quanh (Delta r H < 0)."
+  },
+  {
+    "id": "CONCEPT_025",
+    "concept": "Phản ứng thu nhiệt",
+    "knowledgePointID": "KP_17",
+    "explanation": "Phản ứng hấp thụ năng lượng dưới dạng nhiệt từ môi trường xung quanh (Delta r H > 0)."
+  },
+  {
+    "id": "CONCEPT_026",
+    "concept": "Tốc độ phản ứng",
+    "knowledgePointID": "KP_19",
+    "explanation": "Biến thiên nồng độ của chất phản ứng hoặc sản phẩm trong một đơn vị thời gian."
+  },
+  {
+    "id": "CONCEPT_027",
+    "concept": "Nhóm halogen",
+    "knowledgePointID": "KP_21",
+    "explanation": "Nhóm VIIA gồm các đơn chất F2, Cl2, Br2, I2 với tính oxi hóa mạnh giảm dần từ F đến I."
+  },
+  {
+    "id": "CONCEPT_028",
+    "concept": "Muối halide",
+    "knowledgePointID": "KP_22",
+    "explanation": "Hợp chất tạo bởi anion halide (F-, Cl-, Br-, I-) với cation kim loại."
+  }
+]
